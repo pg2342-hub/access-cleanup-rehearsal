@@ -23,11 +23,15 @@ Turning on a rule like "remove public links from files with patient data" is eas
 
 One rule, "remove public links from files with patient data", looking back 90 days, checked against 30 later days the tool never sees:
 
-RESULTS_TABLE
+| | Turned on for all 34 files at once | Rehearsed first |
+|---|---|---|
+| Opens refused in the next 30 days | 88 | 9 |
+| Known people refused | 37 | 5 |
+| Public links still open, waiting on an owner | 0 | 7 |
 
 "Rehearsed" assumes the approvals come the same day. The files waiting on an owner stay open until they answer, which is the price of not cutting anyone off. A shorter look back is worse: at 30 days the rehearsed count doubles, because people who open a file monthly or quarterly are missed.
 
-Claude's labels matched the answer key on all 175 files in each of three runs, READ_COST in total. The files are short and invented, and I wrote the key, so expect real files to be harder.
+Claude's labels matched the answer key on all 175 files in each of three runs, $2.01 in total. The files are short and invented, and I wrote the key, so expect real files to be harder.
 
 ## What is made up and what is real
 
