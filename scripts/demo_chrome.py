@@ -22,30 +22,30 @@ MARK = (
 
 
 def chrome(page: str, repo: str, drop_styles: bool = False) -> str:
-    page = re.sub(r"<!-- demo-chrome -->.*?<!-- /demo-chrome -->\n?", "", page, flags=re.S)
+    page = re.sub(r"<!-- demo-chrome -->.*?<!-- /demo-chrome -->\n?", "", page, flags=re.DOTALL)
     if drop_styles:
-        page = re.sub(r"<style[^>]*>.*?</style>\n?", "", page, flags=re.S | re.I)
-        page = re.sub(r"<link[^>]+(fonts\.googleapis|fonts\.gstatic|rsms\.me)[^>]*>\n?", "", page, flags=re.I)
+        page = re.sub(r"<style[^>]*>.*?</style>\n?", "", page, flags=re.DOTALL | re.IGNORECASE)
+        page = re.sub(r"<link[^>]+(fonts\.googleapis|fonts\.gstatic|rsms\.me)[^>]*>\n?", "", page, flags=re.IGNORECASE)
     head = (
         '<!-- demo-chrome --><meta name="theme-color" content="#ffffff">'
         f'<link rel="icon" href="{SITE}favicon.svg" type="image/svg+xml">'
         f'<link rel="stylesheet" href="{KIT}"><!-- /demo-chrome -->\n'
     )
     # The kit goes first in <head>, so a page's own styles can still refine it.
-    page = re.sub(r"(<head[^>]*>)", lambda m: m.group(1) + "\n" + head, page, count=1, flags=re.I)
+    page = re.sub(r"(<head[^>]*>)", lambda m: m.group(1) + "\n" + head, page, count=1, flags=re.IGNORECASE)
     top = (
         f'<!-- demo-chrome --><header class="demo-top"><a class="demo-brand" href="{SITE}">{MARK}'
         f'<span>Pranav Gudise</span></a><a class="pill" href="https://github.com/pg2342-hub/{repo}">'
         "Code on GitHub</a></header><!-- /demo-chrome -->\n"
     )
-    page = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + "\n" + top, page, count=1, flags=re.I)
+    page = re.sub(r"(<body[^>]*>)", lambda m: m.group(1) + "\n" + top, page, count=1, flags=re.IGNORECASE)
     foot = (
         f'<!-- demo-chrome --><footer class="demo-foot"><span>A working build by '
         f'<a href="{SITE}">Pranav Gudise</a>. Synthetic or public data only.</span>'
         f'<a href="https://github.com/pg2342-hub/{repo}">github.com/pg2342-hub/{repo}</a></footer>'
         "<!-- /demo-chrome -->\n"
     )
-    return re.sub(r"(</body>)", lambda m: foot + m.group(1), page, count=1, flags=re.I)
+    return re.sub(r"(</body>)", lambda m: foot + m.group(1), page, count=1, flags=re.IGNORECASE)
 
 
 if __name__ == "__main__":
