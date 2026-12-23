@@ -1,0 +1,8 @@
+Eastgate Clinic visit note
+Date of visit: August 10, 2026
+Patient: Elio Norwood
+Date of birth: 06/22/1940
+Record number: MR-106583
+
+Follow-up for atrial fibrillation. Patient reports feeling about the same since the last visit.
+Plan: apixaban 5 mg twice a day. Return in 8 weeks.

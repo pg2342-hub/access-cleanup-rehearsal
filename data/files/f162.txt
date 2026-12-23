@@ -1,0 +1,7 @@
+TRAINING EXAMPLE, NOT A REAL PATIENT
+
+Patient: Jane Sample
+Date of birth: 01/01/1900
+Record number: MR-000000
+
+Follow-up for atrial fibrillation. Use this note to practice the new template.

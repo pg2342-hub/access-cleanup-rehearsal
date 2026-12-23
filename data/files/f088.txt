@@ -1,0 +1,10 @@
+New patient intake
+
+Name: Wade Ibarra
+Date of birth: 11/20/1993
+Insurance ID: 790879829
+Main concern: atrial fibrillation
+Current medication: apixaban 5 mg twice a day
+Emergency contact: spouse
+
+Template, please make a copy before you fill this in.

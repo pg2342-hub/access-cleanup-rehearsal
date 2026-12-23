@@ -1,0 +1,8 @@
+Northfield Clinic visit note
+Date of visit: July 18, 2026
+Patient: Ivo Rasmus
+Date of birth: 10/17/2002
+Record number: MR-740937
+
+Follow-up for migraine. Patient reports feeling about the same since the last visit.
+Plan: sumatriptan 50 mg as needed. Return in 12 weeks.

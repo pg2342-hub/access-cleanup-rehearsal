@@ -1,0 +1,8 @@
+Cedar Hill Clinic visit note
+Date of visit: July 27, 2026
+Patient: Ada Alder
+Date of birth: 12/26/1996
+Record number: MR-566630
+
+Follow-up for rheumatoid arthritis. Patient reports feeling about the same since the last visit.
+Plan: methotrexate 15 mg weekly. Return in 12 weeks.

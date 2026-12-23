@@ -1,0 +1,8 @@
+Millbrook Clinic visit note
+Date of visit: November 16, 2026
+Patient: Luca Moss
+Date of birth: 12/04/1967
+Record number: MR-980529
+
+Follow-up for rheumatoid arthritis. Patient reports feeling about the same since the last visit.
+Plan: methotrexate 15 mg weekly. Return in 12 weeks.

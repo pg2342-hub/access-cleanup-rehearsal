@@ -1,0 +1,27 @@
+name: Read the files with Claude
+on:
+  push:
+    branches: [main]
+    paths: [results/run.txt]
+permissions:
+  contents: write
+jobs:
+  read:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: Read and check
+        env: {ANTHROPIC_API_KEY: "${{ secrets.ANTHROPIC_API_KEY }}"}
+        run: grep -v '^#' results/run.txt | while read -r args; do python scripts/read_files.py $args </dev/null; done
+      - name: Save results
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add results
+          git commit -m "Add file reading results"
+          git pull --rebase
+          git push

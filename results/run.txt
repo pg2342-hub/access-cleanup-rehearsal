@@ -1,0 +1,2 @@
+# arguments for scripts/read_files.py, one run per line
+dev1 --sample

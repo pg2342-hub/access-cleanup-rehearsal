@@ -1,0 +1,10 @@
+New patient intake
+
+Name: Nadia Nakata
+Date of birth: 08/13/1951
+Insurance ID: 539722476
+Main concern: asthma
+Current medication: albuterol inhaler as needed
+Emergency contact: spouse
+
+Template, please make a copy before you fill this in.

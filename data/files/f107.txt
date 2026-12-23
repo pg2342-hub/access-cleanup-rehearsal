@@ -1,0 +1,6 @@
+Payroll run 6, paid September 24, 2026
+
+Esme Desai  Front desk  gross $3360.00  net $1445.00
+Noor Vance  Front desk  gross $2939.00  net $1329.00
+Dev Calder  Front desk  gross $3455.00  net $1473.00
+Noor Lindqvist  Front desk  gross $4137.00  net $1228.00

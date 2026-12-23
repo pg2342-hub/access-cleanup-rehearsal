@@ -1,0 +1,8 @@
+Harbor Street Clinic visit note
+Date of visit: August 12, 2026
+Patient: Jada Rasmus
+Date of birth: 09/25/2003
+Record number: MR-335996
+
+Follow-up for type 2 diabetes. Patient reports feeling about the same since the last visit.
+Plan: metformin 500 mg twice a day. Return in 4 weeks.

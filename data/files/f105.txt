@@ -1,0 +1,6 @@
+Payroll run 4, paid September 30, 2026
+
+Esme Okafor  Nursing  gross $3700.00  net $1470.00
+Cleo Alder  Nursing  gross $3024.00  net $1257.00
+Noor Whitlock  Nursing  gross $3365.00  net $1388.00
+Seth Lindqvist  Nursing  gross $2315.00  net $1536.00

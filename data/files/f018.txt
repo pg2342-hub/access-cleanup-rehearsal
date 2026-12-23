@@ -1,0 +1,8 @@
+Cedar Hill Clinic visit note
+Date of visit: August 4, 2026
+Patient: Dev Lowe
+Date of birth: 07/17/1983
+Record number: MR-837824
+
+Follow-up for depression. Patient reports feeling about the same since the last visit.
+Plan: sertraline 50 mg daily. Return in 12 weeks.

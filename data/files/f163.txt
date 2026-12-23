@@ -1,0 +1,4 @@
+Patient outcomes, Eastgate Clinic
+
+329 patients with type 2 diabetes were seen this quarter. 66% came back on time. Average wait was 23 minutes.
+Groups smaller than 11 people are left out.

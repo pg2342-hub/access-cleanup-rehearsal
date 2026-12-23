@@ -1,0 +1,6 @@
+Payroll run 8, paid December 2, 2026
+
+Kira Whitlock  Billing  gross $4365.00  net $1546.00
+Joel Corliss  Billing  gross $4471.00  net $1576.00
+Luca Zeller  Billing  gross $5002.00  net $1627.00
+Elio Corliss  Billing  gross $4851.00  net $1643.00

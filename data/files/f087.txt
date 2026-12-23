@@ -1,0 +1,10 @@
+New patient intake
+
+Name: Ivo Keane
+Date of birth: 01/22/1961
+Insurance ID: 155974683
+Main concern: atrial fibrillation
+Current medication: apixaban 5 mg twice a day
+Emergency contact: spouse
+
+Template, please make a copy before you fill this in.

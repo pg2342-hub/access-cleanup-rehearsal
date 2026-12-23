@@ -1,0 +1,8 @@
+Cedar Hill Clinic visit note
+Date of visit: October 24, 2026
+Patient: Joel Ibarra
+Date of birth: 09/23/1992
+Record number: MR-198676
+
+Follow-up for chronic kidney disease, stage 3. Patient reports feeling about the same since the last visit.
+Plan: nephrology follow-up in 8 weeks. Return in 4 weeks.

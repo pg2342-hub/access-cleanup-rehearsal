@@ -1,0 +1,6 @@
+Payroll run 3, paid December 7, 2026
+
+Yara Lindqvist  Billing  gross $4221.00  net $1578.00
+Kira Whitlock  Billing  gross $2803.00  net $1251.00
+Amir Nakata  Billing  gross $4992.00  net $1546.00
+Sana Lindqvist  Billing  gross $3616.00  net $1354.00

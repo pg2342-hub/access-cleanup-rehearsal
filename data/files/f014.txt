@@ -1,0 +1,8 @@
+Cedar Hill Clinic visit note
+Date of visit: October 26, 2026
+Patient: Esme Zeller
+Date of birth: 04/04/1994
+Record number: MR-699292
+
+Follow-up for type 2 diabetes. Patient reports feeling about the same since the last visit.
+Plan: metformin 500 mg twice a day. Return in 4 weeks.

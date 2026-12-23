@@ -1,0 +1,8 @@
+Millbrook Clinic visit note
+Date of visit: December 1, 2026
+Patient: Kira Reyes
+Date of birth: 04/25/1991
+Record number: MR-667789
+
+Follow-up for high blood pressure. Patient reports feeling about the same since the last visit.
+Plan: lisinopril 10 mg daily. Return in 6 weeks.
