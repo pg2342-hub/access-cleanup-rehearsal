@@ -7,10 +7,12 @@
    "ready": 17,
    "access_first": 10,
    "ask_owner": 7,
-   "blocked_at_once": 88,
-   "people_blocked_at_once": 37,
-   "blocked_rehearsed": 18,
-   "people_blocked_rehearsed": 13
+   "files_changed": 27,
+   "refused_at_once": 41,
+   "people_refused_at_once": 24,
+   "refused_rehearsed": 18,
+   "people_refused_rehearsed": 13,
+   "refused_at_once_on_files_left_with_owner": 47
   },
   {
    "rule": "public-patient",
@@ -19,10 +21,12 @@
    "ready": 13,
    "access_first": 14,
    "ask_owner": 7,
-   "blocked_at_once": 88,
-   "people_blocked_at_once": 37,
-   "blocked_rehearsed": 10,
-   "people_blocked_rehearsed": 6
+   "files_changed": 27,
+   "refused_at_once": 41,
+   "people_refused_at_once": 24,
+   "refused_rehearsed": 10,
+   "people_refused_rehearsed": 6,
+   "refused_at_once_on_files_left_with_owner": 47
   },
   {
    "rule": "public-patient",
@@ -31,10 +35,12 @@
    "ready": 13,
    "access_first": 14,
    "ask_owner": 7,
-   "blocked_at_once": 88,
-   "people_blocked_at_once": 37,
-   "blocked_rehearsed": 9,
-   "people_blocked_rehearsed": 5
+   "files_changed": 27,
+   "refused_at_once": 41,
+   "people_refused_at_once": 24,
+   "refused_rehearsed": 9,
+   "people_refused_rehearsed": 5,
+   "refused_at_once_on_files_left_with_owner": 47
   },
   {
    "rule": "personal-email",
@@ -43,10 +49,12 @@
    "ready": 17,
    "access_first": 0,
    "ask_owner": 7,
-   "blocked_at_once": 27,
-   "people_blocked_at_once": 8,
-   "blocked_rehearsed": 1,
-   "people_blocked_rehearsed": 1
+   "files_changed": 17,
+   "refused_at_once": 1,
+   "people_refused_at_once": 1,
+   "refused_rehearsed": 1,
+   "people_refused_rehearsed": 1,
+   "refused_at_once_on_files_left_with_owner": 26
   },
   {
    "rule": "personal-email",
@@ -55,10 +63,12 @@
    "ready": 16,
    "access_first": 0,
    "ask_owner": 8,
-   "blocked_at_once": 27,
-   "people_blocked_at_once": 8,
-   "blocked_rehearsed": 0,
-   "people_blocked_rehearsed": 0
+   "files_changed": 16,
+   "refused_at_once": 0,
+   "people_refused_at_once": 0,
+   "refused_rehearsed": 0,
+   "people_refused_rehearsed": 0,
+   "refused_at_once_on_files_left_with_owner": 27
   },
   {
    "rule": "personal-email",
@@ -67,10 +77,12 @@
    "ready": 16,
    "access_first": 0,
    "ask_owner": 8,
-   "blocked_at_once": 27,
-   "people_blocked_at_once": 8,
-   "blocked_rehearsed": 0,
-   "people_blocked_rehearsed": 0
+   "files_changed": 16,
+   "refused_at_once": 0,
+   "people_refused_at_once": 0,
+   "refused_rehearsed": 0,
+   "people_refused_rehearsed": 0,
+   "refused_at_once_on_files_left_with_owner": 27
   },
   {
    "rule": "pay-team-only",
@@ -79,10 +91,12 @@
    "ready": 9,
    "access_first": 8,
    "ask_owner": 2,
-   "blocked_at_once": 33,
-   "people_blocked_at_once": 13,
-   "blocked_rehearsed": 2,
-   "people_blocked_rehearsed": 2
+   "files_changed": 17,
+   "refused_at_once": 19,
+   "people_refused_at_once": 9,
+   "refused_rehearsed": 2,
+   "people_refused_rehearsed": 2,
+   "refused_at_once_on_files_left_with_owner": 14
   },
   {
    "rule": "pay-team-only",
@@ -91,10 +105,12 @@
    "ready": 9,
    "access_first": 8,
    "ask_owner": 2,
-   "blocked_at_once": 33,
-   "people_blocked_at_once": 13,
-   "blocked_rehearsed": 0,
-   "people_blocked_rehearsed": 0
+   "files_changed": 17,
+   "refused_at_once": 19,
+   "people_refused_at_once": 9,
+   "refused_rehearsed": 0,
+   "people_refused_rehearsed": 0,
+   "refused_at_once_on_files_left_with_owner": 14
   },
   {
    "rule": "pay-team-only",
@@ -103,10 +119,12 @@
    "ready": 9,
    "access_first": 8,
    "ask_owner": 2,
-   "blocked_at_once": 33,
-   "people_blocked_at_once": 13,
-   "blocked_rehearsed": 0,
-   "people_blocked_rehearsed": 0
+   "files_changed": 17,
+   "refused_at_once": 19,
+   "people_refused_at_once": 9,
+   "refused_rehearsed": 0,
+   "people_refused_rehearsed": 0,
+   "refused_at_once_on_files_left_with_owner": 14
   },
   {
    "rule": "public-view-only",
@@ -115,10 +133,12 @@
    "ready": 11,
    "access_first": 1,
    "ask_owner": 2,
-   "blocked_at_once": 5,
-   "people_blocked_at_once": 4,
-   "blocked_rehearsed": 2,
-   "people_blocked_rehearsed": 2
+   "files_changed": 12,
+   "refused_at_once": 3,
+   "people_refused_at_once": 3,
+   "refused_rehearsed": 2,
+   "people_refused_rehearsed": 2,
+   "refused_at_once_on_files_left_with_owner": 2
   },
   {
    "rule": "public-view-only",
@@ -127,10 +147,12 @@
    "ready": 10,
    "access_first": 1,
    "ask_owner": 3,
-   "blocked_at_once": 5,
-   "people_blocked_at_once": 4,
-   "blocked_rehearsed": 2,
-   "people_blocked_rehearsed": 2
+   "files_changed": 11,
+   "refused_at_once": 2,
+   "people_refused_at_once": 2,
+   "refused_rehearsed": 2,
+   "people_refused_rehearsed": 2,
+   "refused_at_once_on_files_left_with_owner": 3
   },
   {
    "rule": "public-view-only",
@@ -139,10 +161,12 @@
    "ready": 10,
    "access_first": 1,
    "ask_owner": 3,
-   "blocked_at_once": 5,
-   "people_blocked_at_once": 4,
-   "blocked_rehearsed": 2,
-   "people_blocked_rehearsed": 2
+   "files_changed": 11,
+   "refused_at_once": 2,
+   "people_refused_at_once": 2,
+   "refused_rehearsed": 2,
+   "people_refused_rehearsed": 2,
+   "refused_at_once_on_files_left_with_owner": 3
   }
  ],
  "answer_key": [
@@ -153,10 +177,12 @@
    "ready": 17,
    "access_first": 10,
    "ask_owner": 7,
-   "blocked_at_once": 88,
-   "people_blocked_at_once": 37,
-   "blocked_rehearsed": 18,
-   "people_blocked_rehearsed": 13
+   "files_changed": 27,
+   "refused_at_once": 41,
+   "people_refused_at_once": 24,
+   "refused_rehearsed": 18,
+   "people_refused_rehearsed": 13,
+   "refused_at_once_on_files_left_with_owner": 47
   },
   {
    "rule": "public-patient",
@@ -165,10 +191,12 @@
    "ready": 13,
    "access_first": 14,
    "ask_owner": 7,
-   "blocked_at_once": 88,
-   "people_blocked_at_once": 37,
-   "blocked_rehearsed": 10,
-   "people_blocked_rehearsed": 6
+   "files_changed": 27,
+   "refused_at_once": 41,
+   "people_refused_at_once": 24,
+   "refused_rehearsed": 10,
+   "people_refused_rehearsed": 6,
+   "refused_at_once_on_files_left_with_owner": 47
   },
   {
    "rule": "public-patient",
@@ -177,10 +205,12 @@
    "ready": 13,
    "access_first": 14,
    "ask_owner": 7,
-   "blocked_at_once": 88,
-   "people_blocked_at_once": 37,
-   "blocked_rehearsed": 9,
-   "people_blocked_rehearsed": 5
+   "files_changed": 27,
+   "refused_at_once": 41,
+   "people_refused_at_once": 24,
+   "refused_rehearsed": 9,
+   "people_refused_rehearsed": 5,
+   "refused_at_once_on_files_left_with_owner": 47
   },
   {
    "rule": "personal-email",
@@ -189,10 +219,12 @@
    "ready": 17,
    "access_first": 0,
    "ask_owner": 7,
-   "blocked_at_once": 27,
-   "people_blocked_at_once": 8,
-   "blocked_rehearsed": 1,
-   "people_blocked_rehearsed": 1
+   "files_changed": 17,
+   "refused_at_once": 1,
+   "people_refused_at_once": 1,
+   "refused_rehearsed": 1,
+   "people_refused_rehearsed": 1,
+   "refused_at_once_on_files_left_with_owner": 26
   },
   {
    "rule": "personal-email",
@@ -201,10 +233,12 @@
    "ready": 16,
    "access_first": 0,
    "ask_owner": 8,
-   "blocked_at_once": 27,
-   "people_blocked_at_once": 8,
-   "blocked_rehearsed": 0,
-   "people_blocked_rehearsed": 0
+   "files_changed": 16,
+   "refused_at_once": 0,
+   "people_refused_at_once": 0,
+   "refused_rehearsed": 0,
+   "people_refused_rehearsed": 0,
+   "refused_at_once_on_files_left_with_owner": 27
   },
   {
    "rule": "personal-email",
@@ -213,10 +247,12 @@
    "ready": 16,
    "access_first": 0,
    "ask_owner": 8,
-   "blocked_at_once": 27,
-   "people_blocked_at_once": 8,
-   "blocked_rehearsed": 0,
-   "people_blocked_rehearsed": 0
+   "files_changed": 16,
+   "refused_at_once": 0,
+   "people_refused_at_once": 0,
+   "refused_rehearsed": 0,
+   "people_refused_rehearsed": 0,
+   "refused_at_once_on_files_left_with_owner": 27
   },
   {
    "rule": "pay-team-only",
@@ -225,10 +261,12 @@
    "ready": 9,
    "access_first": 8,
    "ask_owner": 2,
-   "blocked_at_once": 33,
-   "people_blocked_at_once": 13,
-   "blocked_rehearsed": 2,
-   "people_blocked_rehearsed": 2
+   "files_changed": 17,
+   "refused_at_once": 19,
+   "people_refused_at_once": 9,
+   "refused_rehearsed": 2,
+   "people_refused_rehearsed": 2,
+   "refused_at_once_on_files_left_with_owner": 14
   },
   {
    "rule": "pay-team-only",
@@ -237,10 +275,12 @@
    "ready": 9,
    "access_first": 8,
    "ask_owner": 2,
-   "blocked_at_once": 33,
-   "people_blocked_at_once": 13,
-   "blocked_rehearsed": 0,
-   "people_blocked_rehearsed": 0
+   "files_changed": 17,
+   "refused_at_once": 19,
+   "people_refused_at_once": 9,
+   "refused_rehearsed": 0,
+   "people_refused_rehearsed": 0,
+   "refused_at_once_on_files_left_with_owner": 14
   },
   {
    "rule": "pay-team-only",
@@ -249,10 +289,12 @@
    "ready": 9,
    "access_first": 8,
    "ask_owner": 2,
-   "blocked_at_once": 33,
-   "people_blocked_at_once": 13,
-   "blocked_rehearsed": 0,
-   "people_blocked_rehearsed": 0
+   "files_changed": 17,
+   "refused_at_once": 19,
+   "people_refused_at_once": 9,
+   "refused_rehearsed": 0,
+   "people_refused_rehearsed": 0,
+   "refused_at_once_on_files_left_with_owner": 14
   },
   {
    "rule": "public-view-only",
@@ -261,10 +303,12 @@
    "ready": 11,
    "access_first": 1,
    "ask_owner": 2,
-   "blocked_at_once": 5,
-   "people_blocked_at_once": 4,
-   "blocked_rehearsed": 2,
-   "people_blocked_rehearsed": 2
+   "files_changed": 12,
+   "refused_at_once": 3,
+   "people_refused_at_once": 3,
+   "refused_rehearsed": 2,
+   "people_refused_rehearsed": 2,
+   "refused_at_once_on_files_left_with_owner": 2
   },
   {
    "rule": "public-view-only",
@@ -273,10 +317,12 @@
    "ready": 10,
    "access_first": 1,
    "ask_owner": 3,
-   "blocked_at_once": 5,
-   "people_blocked_at_once": 4,
-   "blocked_rehearsed": 2,
-   "people_blocked_rehearsed": 2
+   "files_changed": 11,
+   "refused_at_once": 2,
+   "people_refused_at_once": 2,
+   "refused_rehearsed": 2,
+   "people_refused_rehearsed": 2,
+   "refused_at_once_on_files_left_with_owner": 3
   },
   {
    "rule": "public-view-only",
@@ -285,10 +331,12 @@
    "ready": 10,
    "access_first": 1,
    "ask_owner": 3,
-   "blocked_at_once": 5,
-   "people_blocked_at_once": 4,
-   "blocked_rehearsed": 2,
-   "people_blocked_rehearsed": 2
+   "files_changed": 11,
+   "refused_at_once": 2,
+   "people_refused_at_once": 2,
+   "refused_rehearsed": 2,
+   "people_refused_rehearsed": 2,
+   "refused_at_once_on_files_left_with_owner": 3
   }
  ]
 }

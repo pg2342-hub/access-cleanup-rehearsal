@@ -20,6 +20,8 @@ def main() -> None:
     for f in files:
         got = [r["answers"][f["id"]] for r in runs]
         good = [a for a in got if not a["problem"]]
+        if len(good) < 2:
+            raise SystemExit(f"{f['id']}: fewer than two usable readings, a person has to label it")
         lab = {k: sum(bool(a[v]) for a in good) * 2 > len(good) for k, v in FIELDS.items()}
         best = next((a for a in good if all(a[v] == lab[k] for k, v in FIELDS.items())), {"quote": "", "why": ""})
         labels[f["id"]] = {**lab, "quote": best["quote"], "why": best["why"]}

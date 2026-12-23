@@ -18,9 +18,9 @@ for (const [who, co] of [["claude_labels", E.withLabels(raw, labels)], ["answer_
   table[who] = E.RULES.flatMap(r => [30, 60, 90].map(days => {
     const res = E.rehearse(co, r.id, days), c = E.compare(co, res);
     const people = l => new Set(l.map(o => o[2]).filter(w => w !== "anonymous")).size;
-    return { rule: r.id, days, files: res.length, ready: c.ready, access_first: c.swap, ask_owner: c.held,
-      blocked_at_once: c.cold.length, people_blocked_at_once: people(c.cold),
-      blocked_rehearsed: c.rehearsed.length, people_blocked_rehearsed: people(c.rehearsed) };
+    return { rule: r.id, days, files: res.length, ready: c.ready, access_first: c.swap, ask_owner: c.held, files_changed: c.changed,
+      refused_at_once: c.cold.length, people_refused_at_once: people(c.cold), refused_rehearsed: c.rehearsed.length,
+      people_refused_rehearsed: people(c.rehearsed), refused_at_once_on_files_left_with_owner: c.onHeld.length };
   }));
 }
 fs.writeFileSync(at("results/rehearsal.json"), JSON.stringify(table, null, 1) + "\n");

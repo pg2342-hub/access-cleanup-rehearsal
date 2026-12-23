@@ -15,21 +15,23 @@ Turning on a rule like "remove public links from files with patient data" is eas
 ## What is in here
 
 - `docs/engine.js`: four cleanup rules and the rehearsal, plain JavaScript, used by the page and the tests.
-- `drive/Code.gs`: a Google Apps Script web app that closes and reopens ten sample files in a real Google Drive. It writes each change down first, reads the setting back from Drive, and can only touch the files it created.
+- `drive/Code.gs`: a Google Apps Script web app that closes and reopens ten sample files in a real Google Drive. It writes each change down first, reads the setting back from Drive, and can only close the samples the rehearsal marked ready.
 - `scripts/read_files.py`: Claude (`claude-opus-5-6`, Batches API) decides which files hold patient data or tax and pay data. A yes counts only if the words it quotes are in the file.
 - `scripts/make_company.py`, `scripts/fill_forms.py`: the made-up company and its files.
 
 ## Results
 
-One rule, "remove public links from files with patient data", looking back 90 days, checked against 30 later days the tool never sees:
+One rule, "remove public links from files with patient data", touches 34 files. Looking back 90 days, 13 are ready, 14 need coworkers added first, and 7 wait for an owner. I checked it against 30 later days the tool never sees.
 
-| | Turned on for all 34 files at once | Rehearsed first |
+| | Turned on at once | Rehearsed first |
 |---|---|---|
-| Opens refused in the next 30 days | 88 | 9 |
-| Known people refused | 37 | 5 |
+| Opens refused on the 27 files both change | 41 | 9 |
+| People refused on those files | 24 | 5 |
 | Public links still open, waiting on an owner | 0 | 7 |
 
-"Rehearsed" assumes the approvals come the same day. The files waiting on an owner stay open until they answer, which is the price of not cutting anyone off. A shorter look back is worse: at 30 days the rehearsed count doubles, because people who open a file monthly or quarterly are missed.
+"Rehearsed" assumes the approvals come the same day. On the 7 files left open, turning the rule on at once would refuse another 47 opens, some of them from people who should not have the file at all, so I count those apart.
+
+A shorter look back is worse: at 30 days the rehearsed count is 18, because people who open a file monthly or quarterly are missed. I chose how often the made-up staff open files, with many of them on monthly or quarterly habits, so the direction is worth knowing and the size is not evidence about real companies.
 
 Claude's labels matched the answer key on all 175 files in each of three runs, $2.01 in total. The files are short and invented, and I wrote the key, so expect real files to be harder.
 

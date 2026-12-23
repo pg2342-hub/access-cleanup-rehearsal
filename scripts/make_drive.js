@@ -9,7 +9,7 @@ const labels = fs.existsSync(at("data/labels.json")) ? JSON.parse(fs.readFileSyn
 const res = E.rehearse(E.withLabels(raw, labels), "public-patient", 90).filter(r => r.file.text);
 const take = (o, n) => res.filter(r => r.outcome === o).slice(0, n);
 const picked = [...take("ready", 5), ...take("swap", 3), ...take("ask", 2)];
-const samples = picked.map(r => ({ id: r.file.id, name: r.file.name,
+const samples = picked.map(r => ({ id: r.file.id, name: r.file.name, ready: r.outcome === "ready",
   text: "SAMPLE FILE. Every person and detail below is made up.\n\n" + r.file.text + "\n" }));
 const out = fs.readFileSync(at("drive/Code.gs.tmpl"), "utf8").replace("/*SAMPLES*/", () => JSON.stringify(samples, null, 2));
 fs.writeFileSync(at("drive/Code.gs"), out);

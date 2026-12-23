@@ -4,38 +4,58 @@
  * Setup, once: paste this file into a new project at script.google.com, run `setup`, approve the prompt,
  * then Deploy > New deployment > Web app, "Execute as: Me", "Who has access: Anyone".
  *
- * It can only touch the files that `setup` creates. Callers name a sample by its short id; Drive ids are never
- * accepted from outside. Every change is written down first, so undo puts back exactly what was there.
+ * It can only touch the files that `setup` creates, and only close the ones the rehearsal marked ready. Callers name
+ * a sample by its short id; Drive ids are never accepted from outside. Each change is written down before it is made,
+ * and undo opens the file to anyone with the link again, which is how every sample starts.
  */
 const SAMPLES = /*SAMPLES*/;
 const FOLDER = 'Access cleanup rehearsal samples';
 const RESET_AFTER_MIN = 15;
+const COOLDOWN_SEC = 5;
 const props = () => PropertiesService.getScriptProperties();
 
 /** Creates the sample files, each open to anyone with the link. Safe to run twice. */
 function setup() {
-  const known = JSON.parse(props().getProperty('files') || '{}');
-  const found = DriveApp.getFoldersByName(FOLDER);
-  const folder = found.hasNext() ? found.next() : DriveApp.createFolder(FOLDER);
-  SAMPLES.forEach(s => {
-    if (!known[s.id]) {
-      known[s.id] = folder.createFile('SAMPLE ' + s.name, s.text, MimeType.PLAIN_TEXT).getId();
-      props().setProperty('files', JSON.stringify(known));
-    }
-    setPublic_(known[s.id], true);
-  });
-  props().setProperty('log', '[]');
-  Logger.log('Ready: ' + SAMPLES.length + ' sample files.');
+  const lock = LockService.getScriptLock();
+  lock.waitLock(20000);
+  try {
+    const known = files_();
+    const found = DriveApp.getFoldersByName(FOLDER);
+    const folder = found.hasNext() ? found.next() : DriveApp.createFolder(FOLDER);
+    SAMPLES.forEach(s => {
+      if (!known[s.id]) {
+        known[s.id] = folder.createFile('SAMPLE ' + s.name, s.text, MimeType.PLAIN_TEXT).getId();
+        props().setProperty('files', JSON.stringify(known));
+      } else {
+        DriveApp.getFileById(known[s.id]).setContent(s.text);
+      }
+      setPublic_(known[s.id], true);
+    });
+    props().setProperty('log', '[]');
+    Logger.log('Ready: ' + SAMPLES.length + ' sample files.');
+  } finally {
+    lock.releaseLock();
+  }
 }
 
-function doGet() { return answer_(() => state_()); }
+function doGet() {
+  return answer_(() => {
+    const log = log_();
+    if (log.length && Date.now() - log[log.length - 1].at > RESET_AFTER_MIN * 60000) undo_();
+    return state_();
+  });
+}
 
 function doPost(e) {
   return answer_(() => {
     const body = JSON.parse(e.postData.contents);
-    if (body.action === 'apply') return apply_(body.ids);
-    if (body.action === 'undo') return undo_();
-    throw new Error('Unknown action');
+    if (body.action !== 'apply' && body.action !== 'undo') throw new Error('Unknown action');
+    const ids = body.action === 'apply' ? check_(body.ids) : [];
+    const last = Number(props().getProperty('last') || 0);
+    if (Date.now() - last < COOLDOWN_SEC * 1000) throw new Error('Someone just changed these files. Try again in a few seconds.');
+    props().setProperty('last', String(Date.now()));
+    const failed = body.action === 'apply' ? apply_(ids) : undo_();
+    return Object.assign(state_(), { failed: failed });
   });
 }
 
@@ -56,41 +76,52 @@ function answer_(work) {
 
 const files_ = () => JSON.parse(props().getProperty('files') || '{}');
 const log_ = () => JSON.parse(props().getProperty('log') || '[]');
+const save_ = log => props().setProperty('log', JSON.stringify(log));
 
-/** What Drive itself says about each sample right now. */
+/** Only samples the rehearsal marked ready may be closed. The page follows the same rule; this enforces it. */
+function check_(ids) {
+  const ready = new Set(SAMPLES.filter(s => s.ready).map(s => s.id));
+  if (!Array.isArray(ids) || !ids.length || ids.some(id => !ready.has(id))) throw new Error('Only the ready sample files can be closed');
+  return [...new Set(ids)];
+}
+
+/** What Drive itself says about each sample right now. A file Drive cannot read shows as unknown (null). */
 function state_() {
-  const log = log_();
-  if (log.length && Date.now() - log[log.length - 1].at > RESET_AFTER_MIN * 60000) undo_();
   const files = files_();
   return {
-    files: SAMPLES.filter(s => files[s.id]).map(s => ({
-      id: s.id, public: isPublic_(files[s.id]), url: 'https://drive.google.com/file/d/' + files[s.id] + '/view',
-    })),
-    log: log_(),
+    files: SAMPLES.filter(s => files[s.id]).map(s => {
+      let open = null;
+      try { open = isPublic_(files[s.id]); } catch (err) { /* stays unknown */ }
+      return { id: s.id, public: open, url: 'https://drive.google.com/file/d/' + files[s.id] + '/view' };
+    }),
     resetAfterMin: RESET_AFTER_MIN,
   };
 }
 
+/** Closes files one by one and returns the ids Drive refused. One bad file does not stop the others. */
 function apply_(ids) {
   const files = files_();
-  if (!Array.isArray(ids) || !ids.length || ids.some(id => typeof id !== 'string' || !Object.hasOwn(files, id))) {
-    throw new Error('Unknown sample file');
-  }
-  [...new Set(ids)].forEach(id => {
-    if (!isPublic_(files[id])) return;
-    const log = log_();
-    log.push({ id: id, at: Date.now(), before: 'anyone with the link can view', after: 'private' });
-    props().setProperty('log', JSON.stringify(log));
-    setPublic_(files[id], false);
+  return ids.filter(id => {
+    try {
+      if (!isPublic_(files[id])) return false;
+      save_(log_().filter(c => c.id !== id).concat({ id: id, at: Date.now() }));
+      setPublic_(files[id], false);
+      return false;
+    } catch (err) {
+      return true;
+    }
   });
-  return state_();
 }
 
+/** Opens every file in the log again. A file leaves the log once Drive has been asked, so one bad file cannot block the rest. */
 function undo_() {
   const files = files_();
-  log_().slice().reverse().forEach(c => setPublic_(files[c.id], true));
-  props().setProperty('log', '[]');
-  return state_();
+  return log_().map(c => c.id).filter(id => {
+    let bad = false;
+    try { setPublic_(files[id], true); } catch (err) { bad = true; }
+    save_(log_().filter(c => c.id !== id));
+    return bad;
+  });
 }
 
 function isPublic_(driveId) {
@@ -99,8 +130,7 @@ function isPublic_(driveId) {
 
 /** Change the setting, then read it back from Drive. A change that did not take is an error, not a success. */
 function setPublic_(driveId, on) {
-  const file = DriveApp.getFileById(driveId);
-  if (on) file.setSharing(DriveApp.Access.ANYONE_WITH_LINK, DriveApp.Permission.VIEW);
-  else file.setSharing(DriveApp.Access.PRIVATE, DriveApp.Permission.NONE);
+  // Drive refuses Permission.NONE together with Access.PRIVATE, so a private file is set to PRIVATE + VIEW.
+  DriveApp.getFileById(driveId).setSharing(on ? DriveApp.Access.ANYONE_WITH_LINK : DriveApp.Access.PRIVATE, DriveApp.Permission.VIEW);
   if (isPublic_(driveId) !== on) throw new Error('Drive did not accept the change');
 }
