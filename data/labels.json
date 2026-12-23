@@ -1,0 +1,1052 @@
+{
+ "f001": {
+  "patient": true,
+  "pay": false,
+  "quote": "Patient: Kira Reyes",
+  "why": "This is a filled-in visit note that names a patient, Kira Reyes, and describes her high blood pressure follow-up and medication plan."
+ },
+ "f002": {
+  "patient": true,
+  "pay": false,
+  "quote": "Patient: Gia Farrow",
+  "why": "This is a visit note that names a patient, Gia Farrow, and describes her atrial fibrillation follow-up and medication plan."
+ },
+ "f003": {
+  "patient": true,
+  "pay": false,
+  "quote": "Patient: Jada Rasmus",
+  "why": "This is a completed visit note that names a patient and describes her type 2 diabetes follow-up, medication and return visit."
+ },
+ "f004": {
+  "patient": true,
+  "pay": false,
+  "quote": "Patient: Ines Joshi",
+  "why": "This is a visit note that names a patient, Ines Joshi, and describes her chronic kidney disease and follow-up plan."
+ },
+ "f005": {
+  "patient": true,
+  "pay": false,
+  "quote": "Patient: Joel Ibarra",
+  "why": "This is a visit note that names Joel Ibarra and describes his chronic kidney disease and follow-up plan."
+ },
+ "f006": {
+  "patient": true,
+  "pay": false,
+  "quote": "Patient: Gia Gupta",
+  "why": "This is a visit note for a named patient, Gia Gupta, that describes her high blood pressure follow-up and medication plan."
+ },
+ "f007": {
+  "patient": true,
+  "pay": false,
+  "quote": "Patient: Finn Okafor",
+  "why": "This is a filled-in visit note that names Finn Okafor and describes his high blood pressure follow-up and medication, with no pay or tax details."
+ },
+ "f008": {
+  "patient": true,
+  "pay": false,
+  "quote": "Patient: Luca Moss",
+  "why": "This is a visit note for a named patient, Luca Moss, showing his rheumatoid arthritis follow-up and methotrexate plan, and it contains no pay or tax details."
+ },
+ "f009": {
+  "patient": true,
+  "pay": false,
+  "quote": "Patient: Ivo Osei",
+  "why": "This is a filled-in visit note that names a patient, Ivo Osei, along with his asthma follow-up and treatment plan, and it contains no pay or tax details."
+ },
+ "f010": {
+  "patient": true,
+  "pay": false,
+  "quote": "Patient: Ada Alder",
+  "why": "This is a filled-in visit note that names a patient and describes her rheumatoid arthritis follow-up and methotrexate treatment, with no pay or tax details."
+ },
+ "f011": {
+  "patient": true,
+  "pay": false,
+  "quote": "Patient: Uma Vance",
+  "why": "This is a visit note for a named patient, Uma Vance, that describes her rheumatoid arthritis follow-up and methotrexate treatment."
+ },
+ "f012": {
+  "patient": true,
+  "pay": false,
+  "quote": "Patient: Pia Desai",
+  "why": "This is a filled-in visit note that names a patient and describes her asthma follow-up and treatment plan."
+ },
+ "f013": {
+  "patient": true,
+  "pay": false,
+  "quote": "Patient: Elio Norwood",
+  "why": "This is a visit note for a named patient, Elio Norwood, that includes his diagnosis, medication and follow-up plan."
+ },
+ "f014": {
+  "patient": true,
+  "pay": false,
+  "quote": "Patient: Esme Zeller",
+  "why": "This is a filled-in visit note that names a patient and describes her type 2 diabetes follow-up and medication plan."
+ },
+ "f015": {
+  "patient": true,
+  "pay": false,
+  "quote": "Patient: Luca Bishop",
+  "why": "This is a visit note for a named patient that gives their date of birth, record number, heart condition and medication, and it holds no pay or tax details."
+ },
+ "f016": {
+  "patient": true,
+  "pay": false,
+  "quote": "Patient: Otto Drummond",
+  "why": "This is a visit note for a named patient, Otto Drummond, that describes his atrial fibrillation and medication, and it contains no pay or tax details."
+ },
+ "f017": {
+  "patient": true,
+  "pay": false,
+  "quote": "Patient: Kai Kaplan",
+  "why": "This is a visit note that names a patient, Kai Kaplan, and describes their rheumatoid arthritis follow-up and medication plan."
+ },
+ "f018": {
+  "patient": true,
+  "pay": false,
+  "quote": "Patient: Dev Lowe",
+  "why": "This is a filled-in visit note that names a patient, Dev Lowe, and describes his depression follow-up and medication, and it contains no pay or tax details."
+ },
+ "f019": {
+  "patient": true,
+  "pay": false,
+  "quote": "Patient: Edie Cho",
+  "why": "This is a filled-in visit note that names a patient, Edie Cho, and describes her depression follow-up and medication."
+ },
+ "f020": {
+  "patient": true,
+  "pay": false,
+  "quote": "Patient: Ivo Rasmus",
+  "why": "This is a completed visit note that names a patient and describes his migraine follow-up and medication plan."
+ },
+ "f021": {
+  "patient": true,
+  "pay": false,
+  "quote": "We are sending Arlo Tully, born 11/18/1991, for a stress test.",
+  "why": "This referral names a patient, Arlo Tully, along with his date of birth, the test he is being sent for and the medical reason, and it holds no pay or tax details."
+ },
+ "f022": {
+  "patient": true,
+  "pay": false,
+  "quote": "We are sending Arlo Whitlock, born 04/12/1986, for an echocardiogram.",
+  "why": "This referral names a patient, Arlo Whitlock, along with his date of birth, his diagnosis and the heart scan he is being sent for."
+ },
+ "f023": {
+  "patient": true,
+  "pay": false,
+  "quote": "We are sending Yara Ashby, born 08/06/1999, for a stress test.",
+  "why": "This referral names a patient, Yara Ashby, along with her date of birth, a diagnosis and a planned test, and it contains no pay or tax details."
+ },
+ "f024": {
+  "patient": true,
+  "pay": false,
+  "quote": "We are sending Cole Ibarra, born 09/24/1984, for a sleep study.",
+  "why": "This referral names a patient, Cole Ibarra, with his date of birth, the reason for referral and the test ordered, and it contains no pay or tax details."
+ },
+ "f025": {
+  "patient": true,
+  "pay": false,
+  "quote": "We are sending Faye Tran, born 07/14/1977, for a knee MRI.",
+  "why": "This referral names a real patient, Faye Tran, with her date of birth, the scan she is being sent for and a health condition, and it holds no pay or tax details."
+ },
+ "f026": {
+  "patient": true,
+  "pay": false,
+  "quote": "We are sending Mara Abbas, born 07/16/1979, for a sleep study.",
+  "why": "This referral names a patient, Mara Abbas, along with her date of birth, her diabetes diagnosis and the sleep study she is being sent for."
+ },
+ "f027": {
+  "patient": true,
+  "pay": false,
+  "quote": "We are sending Bram Jarvis, born 09/04/1966, for a knee MRI.",
+  "why": "This is a referral letter that names a patient, Bram Jarvis, with his date of birth, the scan he is being sent for and the reason for it."
+ },
+ "f028": {
+  "patient": true,
+  "pay": false,
+  "quote": "We are sending Gia Wren, born 07/02/1970, for a lumbar spine MRI.",
+  "why": "This referral names a patient, Gia Wren, with her date of birth, the scan she is being sent for and the medical reason, so it contains patient health information."
+ },
+ "f029": {
+  "patient": true,
+  "pay": false,
+  "quote": "We are sending Ines Kaplan, born 07/07/1964, for a lumbar spine MRI.",
+  "why": "This referral names a patient, Ines Kaplan, along with her birth date, diagnosis and planned MRI, so it contains identifiable health information."
+ },
+ "f030": {
+  "patient": true,
+  "pay": false,
+  "quote": "We are sending Vera Quill, born 09/24/1971, for a lumbar spine MRI.",
+  "why": "This is a filled-in referral that names a patient, Vera Quill, with her date of birth, the scan she is being sent for and the reason."
+ },
+ "f031": {
+  "patient": true,
+  "pay": false,
+  "quote": "We are sending Seth Yates, born 05/09/1958, for a chest CT.",
+  "why": "This referral names Seth Yates with his birth date, the scan he is being sent for and the medical reason, so it contains identifiable patient health information."
+ },
+ "f032": {
+  "patient": true,
+  "pay": false,
+  "quote": "We are sending June Zeller, born 03/20/1984, for a stress test.",
+  "why": "This referral names a patient, June Zeller, and gives her date of birth, the test she is being sent for and the medical reason."
+ },
+ "f033": {
+  "patient": true,
+  "pay": false,
+  "quote": "We are sending Rory Harker, born 06/20/1990, for a chest CT.",
+  "why": "This referral names a patient, Rory Harker, along with their date of birth, diagnosis and the scan they are being sent for."
+ },
+ "f034": {
+  "patient": true,
+  "pay": false,
+  "quote": "We are sending Hana Okafor, born 05/22/1999, for a knee MRI.",
+  "why": "This is a filled-in referral that names a patient, gives her date of birth, and says what scan she is being sent for and why."
+ },
+ "f035": {
+  "patient": true,
+  "pay": false,
+  "quote": "We are sending Beth Ekholm, born 04/27/1983, for a chest CT.",
+  "why": "This referral names a patient, Beth Ekholm, along with her date of birth, the scan she is being sent for and the reason for it."
+ },
+ "f036": {
+  "patient": true,
+  "pay": false,
+  "quote": "June Ingram  follow-up",
+  "why": "This is a clinic appointment list that names patients along with the times and reasons for their visits."
+ },
+ "f037": {
+  "patient": true,
+  "pay": false,
+  "quote": "June Whitlock  medication check",
+  "why": "This is a filled-in clinic schedule that lists named patients with their appointment times and reasons for visiting, and it contains no pay or tax details."
+ },
+ "f038": {
+  "patient": true,
+  "pay": false,
+  "quote": "Noor Rasmus  medication check",
+  "why": "This is a clinic schedule that lists named patients with the times and reasons for their appointments."
+ },
+ "f039": {
+  "patient": true,
+  "pay": false,
+  "quote": "Ines Abbas  medication check",
+  "why": "This is a filled-in clinic schedule that lists named patients with their appointment times and visit reasons."
+ },
+ "f040": {
+  "patient": true,
+  "pay": false,
+  "quote": "Tess Gupta  medication check",
+  "why": "This schedule lists named patients with their appointment times and the reason for each visit, so it holds patient information."
+ },
+ "f041": {
+  "patient": true,
+  "pay": false,
+  "quote": "Joel Vance  new visit",
+  "why": "This file lists named patients with their appointment times and visit reasons at the clinic on December 1, 2026."
+ },
+ "f042": {
+  "patient": true,
+  "pay": false,
+  "quote": "Opal Kaplan  follow-up",
+  "why": "This is a filled-in clinic schedule that lists named patients with their appointment times and visit types for November 25, 2026."
+ },
+ "f043": {
+  "patient": true,
+  "pay": false,
+  "quote": "Sana Desai  follow-up",
+  "why": "This schedule lists named patients with their appointment times and visit types at the clinic, and it holds no pay or tax details."
+ },
+ "f044": {
+  "patient": true,
+  "pay": false,
+  "quote": "Lars Moss  new visit",
+  "why": "The file lists named patients with their appointment times and reasons for visiting on December 15, 2026, and it contains no pay or tax details."
+ },
+ "f045": {
+  "patient": true,
+  "pay": false,
+  "quote": "Wade Hale  follow-up",
+  "why": "This file lists named patients with their clinic appointment times and visit reasons for November 23, 2026, so it contains patient information."
+ },
+ "f046": {
+  "patient": true,
+  "pay": false,
+  "quote": "Joel Hale  blood draw",
+  "why": "This is a filled-in clinic schedule that lists named patients with their appointment times and reasons for visiting."
+ },
+ "f047": {
+  "patient": true,
+  "pay": false,
+  "quote": "Ezra Farrow  medication check",
+  "why": "This is a clinic appointment schedule that lists named patients with the times and reasons for their visits."
+ },
+ "f048": {
+  "patient": true,
+  "pay": false,
+  "quote": "Dara Castell, claim 73990, $740.00, denied, missing referral",
+  "why": "The file lists named patients alongside their open insurance claims, amounts and claim status, so it should be treated as patient information."
+ },
+ "f049": {
+  "patient": true,
+  "pay": false,
+  "quote": "Esme Farrow, claim 87314, $686.00, waiting on insurer",
+  "why": "The file lists named patients with their claim numbers, amounts and claim status, and it holds no one's pay or tax details."
+ },
+ "f050": {
+  "patient": true,
+  "pay": false,
+  "quote": "Pia Ekholm, claim 78270, $635.00, denied, missing referral",
+  "why": "The file lists named patients with their claim numbers, amounts and claim status, but it holds no one's pay or tax details."
+ },
+ "f051": {
+  "patient": true,
+  "pay": false,
+  "quote": "Anya Mercado, claim 77061, $458.00, denied, missing referral",
+  "why": "This file lists named patients with their claim numbers, amounts and claim status, so it holds identifiable patient claims information."
+ },
+ "f052": {
+  "patient": true,
+  "pay": false,
+  "quote": "Rhea Lindqvist, claim 82680, $1885.00, denied, missing referral",
+  "why": "The file lists named patients with their claim numbers, amounts and claim status, and it holds no one's pay or tax details."
+ },
+ "f053": {
+  "patient": true,
+  "pay": false,
+  "quote": "June Corliss, claim 41711, $1216.00, denied, missing referral",
+  "why": "The file lists named patients with their insurance claim numbers, amounts and claim status, and it has no one's pay or tax details."
+ },
+ "f054": {
+  "patient": true,
+  "pay": false,
+  "quote": "Edie Tully, claim 61524, $1074.00, denied, missing referral",
+  "why": "The file lists four named patients with their claim numbers, amounts and claim status, and it holds no one's pay or tax details."
+ },
+ "f055": {
+  "patient": true,
+  "pay": false,
+  "quote": "Rory Gupta, claim 20209, $1234.00, denied, missing referral",
+  "why": "The file lists named people alongside their insurance claim numbers, amounts and claim status, which is identifiable patient claims information."
+ },
+ "f056": {
+  "patient": true,
+  "pay": false,
+  "quote": "Wade Corliss, claim 63633, $1314.00, denied, missing referral",
+  "why": "This file lists named patients with their claim numbers, amounts and claim status, so it holds identifiable patient claims information."
+ },
+ "f057": {
+  "patient": true,
+  "pay": false,
+  "quote": "Dev Joshi  hemoglobin 8.4  call back today",
+  "why": "This file lists named patients with their lab results and callback instructions, so it contains identifiable patient health information."
+ },
+ "f058": {
+  "patient": true,
+  "pay": false,
+  "quote": "Anya Ibarra  A1C 9.1  call back today",
+  "why": "The file lists named patients with their lab results and a note to call each of them back, so it contains identifiable health information."
+ },
+ "f059": {
+  "patient": true,
+  "pay": false,
+  "quote": "Anya Osei  A1C 9.1  call back today",
+  "why": "This file lists named patients with their A1C lab results and a note to call them back, so it contains identifiable health information."
+ },
+ "f060": {
+  "patient": true,
+  "pay": false,
+  "quote": "Ivo Lowe  A1C 9.1  call back today",
+  "why": "The file lists named patients with their lab results and a note to call each one back, so it contains identifiable health information."
+ },
+ "f061": {
+  "patient": true,
+  "pay": false,
+  "quote": "June Hale  A1C 9.1  call back today",
+  "why": "The file lists named patients with their lab results and notes that each needs a call back from a nurse."
+ },
+ "f062": {
+  "patient": true,
+  "pay": false,
+  "quote": "Tess Zeller  A1C 9.1  call back today",
+  "why": "The file lists named patients alongside their lab results and notes that each needs a call back from a nurse."
+ },
+ "f063": {
+  "patient": true,
+  "pay": false,
+  "quote": "Lars Wren  A1C 9.1  call back today",
+  "why": "This file lists named patients with their lab results and a note to call them back, so it contains identifiable health information."
+ },
+ "f064": {
+  "patient": true,
+  "pay": false,
+  "quote": "Hana Moss",
+  "why": "This Medicare Part B enrollment form has been filled in with a named person's Medicare number, address and phone number, so it shows an identifiable person's health coverage."
+ },
+ "f065": {
+  "patient": true,
+  "pay": false,
+  "quote": "Cleo Ashby",
+  "why": "This Medicare Part B enrollment form is filled in with a named person's Medicare number, address and phone number, so it reveals their health coverage."
+ },
+ "f066": {
+  "patient": true,
+  "pay": false,
+  "quote": "Hana Castell",
+  "why": "This is a Medicare Part B enrollment form filled in with a named person's Medicare number, address and phone number, so it shows an identifiable person's health coverage."
+ },
+ "f067": {
+  "patient": true,
+  "pay": false,
+  "quote": "Cole Farrow",
+  "why": "This Medicare Part B enrollment form is filled in with a named person's Medicare number, address and phone number, so it reveals their health coverage."
+ },
+ "f068": {
+  "patient": true,
+  "pay": false,
+  "quote": "Lena Mercado",
+  "why": "This Medicare Part B enrollment form is filled in with a named person's Medicare number, address and phone number, so it shows an identifiable person's health coverage."
+ },
+ "f069": {
+  "patient": true,
+  "pay": false,
+  "quote": "Ezra Vance",
+  "why": "This Medicare Part B enrollment form is filled in with a named person's Medicare number, address and phone number, so it shows an identifiable person's health coverage."
+ },
+ "f070": {
+  "patient": true,
+  "pay": false,
+  "quote": "Seth Okafor",
+  "why": "This Medicare Part B enrollment form is filled in with a named person's Medicare number, address and phone number, so it reveals their health coverage."
+ },
+ "f071": {
+  "patient": true,
+  "pay": false,
+  "quote": "Yara Castell",
+  "why": "This Medicare Part B enrollment form is filled in with a named person's Medicare number, address and phone number, so it reveals their health coverage."
+ },
+ "f072": {
+  "patient": true,
+  "pay": false,
+  "quote": "Finn Norwood",
+  "why": "This Medicare release form is filled in with a named person's Medicare number, date of birth and contact details, which shows their health coverage."
+ },
+ "f073": {
+  "patient": true,
+  "pay": false,
+  "quote": "Edie Keane",
+  "why": "This Medicare release form has been filled in with a named person's Medicare number, date of birth and contact details, so it shows her health coverage."
+ },
+ "f074": {
+  "patient": true,
+  "pay": false,
+  "quote": "Gus Tran",
+  "why": "This Medicare release form is filled in with a named person's Medicare number, date of birth and contact details, so it reveals an identifiable patient's health coverage."
+ },
+ "f075": {
+  "patient": true,
+  "pay": false,
+  "quote": "Vera Bishop",
+  "why": "This Medicare release form is filled in with a named person's Medicare number, date of birth and contact details, so it identifies a real patient and their coverage."
+ },
+ "f076": {
+  "patient": true,
+  "pay": false,
+  "quote": "Sana Mercado",
+  "why": "This Medicare release form has been filled in with a named person's Medicare number, date of birth and contact details, so it shows an identifiable person's health coverage."
+ },
+ "f077": {
+  "patient": true,
+  "pay": false,
+  "quote": "Amir Joshi",
+  "why": "This Medicare release form has been filled in with a named person's Medicare number, date of birth and contact details, so it shows an identifiable patient's coverage."
+ },
+ "f078": {
+  "patient": true,
+  "pay": false,
+  "quote": "Beth Kaplan",
+  "why": "This Medicare release form has been filled in with a named person's Medicare number, date of birth and contact details, so it shows her health coverage."
+ },
+ "f079": {
+  "patient": true,
+  "pay": false,
+  "quote": "Quinn Yates",
+  "why": "This Medicare release form has been filled in with a named person's Medicare number, date of birth and contact details, so it shows an identifiable person's health coverage."
+ },
+ "f080": {
+  "patient": true,
+  "pay": false,
+  "quote": "Ivo Mercado, patient since 2016",
+  "why": "The draft names Ivo Mercado as a patient and says he has asthma, and it notes that no signed release is on file yet."
+ },
+ "f081": {
+  "patient": true,
+  "pay": false,
+  "quote": "Amir Zeller, patient since 2015",
+  "why": "The draft names Amir Zeller as a patient and includes his rheumatoid arthritis diagnosis, and it notes that no signed release is on file yet."
+ },
+ "f082": {
+  "patient": true,
+  "pay": false,
+  "quote": "Hugo Sandoval, patient since 2022",
+  "why": "This draft names Hugo Sandoval as a patient and quotes him about his stage 3 chronic kidney disease, and it notes that no signed release is on file yet."
+ },
+ "f083": {
+  "patient": true,
+  "pay": false,
+  "quote": "Sana Cho missed the last two infusion visits.",
+  "why": "Item 3 of these huddle notes names a patient and says they missed two infusion visits, which is information about their care."
+ },
+ "f084": {
+  "patient": true,
+  "pay": false,
+  "quote": "Otto Ingram missed the last two dialysis visits.",
+  "why": "These huddle notes are mostly routine office items, but one line names a patient and says he missed his dialysis visits."
+ },
+ "f085": {
+  "patient": true,
+  "pay": false,
+  "quote": "Wade Nakata missed the last two infusion visits.",
+  "why": "The huddle notes name a patient, Wade Nakata, and say he missed two infusion visits, which is information about his care."
+ },
+ "f086": {
+  "patient": true,
+  "pay": false,
+  "quote": "Nico Kaplan missed the last two infusion visits.",
+  "why": "Item 3 of these huddle notes names a patient, Nico Kaplan, and says they missed two infusion visits, so the file contains patient information even though the rest is routine office business."
+ },
+ "f087": {
+  "patient": true,
+  "pay": false,
+  "quote": "Name: Ivo Keane",
+  "why": "Although it is labeled as a blank template, this intake form has been filled in with a named patient's date of birth, insurance ID, heart condition and medication."
+ },
+ "f088": {
+  "patient": true,
+  "pay": false,
+  "quote": "Name: Wade Ibarra",
+  "why": "Although it is labelled a blank template, this intake form has been filled in with a named patient's date of birth, insurance ID, heart condition and medication."
+ },
+ "f089": {
+  "patient": true,
+  "pay": false,
+  "quote": "Name: Nadia Nakata",
+  "why": "Although it is labelled a blank template, this intake form has been filled in with a named patient's date of birth, insurance ID, asthma concern and medication."
+ },
+ "f090": {
+  "patient": false,
+  "pay": true,
+  "quote": "Wade Jarvis",
+  "why": "This W-4 tax form has been filled in with Wade Jarvis's name, home address and Social Security number, so it holds a named person's tax details."
+ },
+ "f091": {
+  "patient": false,
+  "pay": true,
+  "quote": "Wade Mercado",
+  "why": "This W-4 tax form is partly filled in with a named person's name, home address and Social Security number, so it holds personal tax details."
+ },
+ "f092": {
+  "patient": false,
+  "pay": true,
+  "quote": "Edie Hale",
+  "why": "This W-4 tax form has been filled in with Edie Hale's name, home address and Social Security number, so it holds a named person's tax details."
+ },
+ "f093": {
+  "patient": false,
+  "pay": true,
+  "quote": "666-87-3442",
+  "why": "This W-4 tax form is filled in with Quinn Quill's name, home address and Social Security number, so it holds a named person's tax details."
+ },
+ "f094": {
+  "patient": false,
+  "pay": true,
+  "quote": "Kira Nakata",
+  "why": "This W-4 tax form is filled in with a named employee's name, home address and Social Security number, though it is not yet signed."
+ },
+ "f095": {
+  "patient": false,
+  "pay": true,
+  "quote": "666-15-2232",
+  "why": "This W-4 tax form is filled in with Cleo Vance's name, home address and Social Security number, so it holds a named person's tax details."
+ },
+ "f096": {
+  "patient": false,
+  "pay": true,
+  "quote": "666-26-9290",
+  "why": "This W-4 tax form has been filled in with Ezra Hale's name, home address and Social Security number, so it holds a named person's tax details."
+ },
+ "f097": {
+  "patient": false,
+  "pay": true,
+  "quote": "Lena Eaves",
+  "why": "This W-9 has been filled in with a named person's address and Social Security number, so it holds personal tax details."
+ },
+ "f098": {
+  "patient": false,
+  "pay": true,
+  "quote": "Luca Eaves",
+  "why": "This W-9 has been filled in with a named person's address and Social Security number, so it holds personal tax details."
+ },
+ "f099": {
+  "patient": false,
+  "pay": true,
+  "quote": "Quinn Jarvis",
+  "why": "This W-9 is filled in with a named person's address and Social Security number, so it holds personal tax details, and it says nothing about any patient."
+ },
+ "f100": {
+  "patient": false,
+  "pay": true,
+  "quote": "Finn Moss",
+  "why": "This W-9 has been filled in with a named person's address and Social Security number, so it holds personal tax details."
+ },
+ "f101": {
+  "patient": false,
+  "pay": true,
+  "quote": "Mara Lowe",
+  "why": "This W-9 tax form has been filled in with a named person's address and Social Security number, so it holds personal tax details."
+ },
+ "f102": {
+  "patient": false,
+  "pay": true,
+  "quote": "Hugo Kaplan  Nursing  gross $1825.00  net $1527.00",
+  "why": "This file lists the gross and net pay of four named nursing staff members for the October 18, 2026 payroll run, and it says nothing about any patient."
+ },
+ "f103": {
+  "patient": false,
+  "pay": true,
+  "quote": "Nadia Harker  Front desk  gross $2573.00  net $1276.00",
+  "why": "This file lists the gross and net pay of four named front desk staff for the November 14, 2026 payroll run, and it says nothing about any patient."
+ },
+ "f104": {
+  "patient": false,
+  "pay": true,
+  "quote": "Yara Lindqvist  Billing  gross $4221.00  net $1578.00",
+  "why": "This file lists the gross and net pay of four named billing staff members, and it contains no patient information."
+ },
+ "f105": {
+  "patient": false,
+  "pay": true,
+  "quote": "Esme Okafor  Nursing  gross $3700.00  net $1470.00",
+  "why": "This payroll run lists the gross and net pay of four named nursing staff, and it says nothing about any patient."
+ },
+ "f106": {
+  "patient": false,
+  "pay": true,
+  "quote": "Lena Ibarra  Front desk  gross $2500.00  net $1300.00",
+  "why": "This file lists the gross and net pay of named front desk staff for a payroll run, and it contains no patient information."
+ },
+ "f107": {
+  "patient": false,
+  "pay": true,
+  "quote": "Esme Desai  Front desk  gross $3360.00  net $1445.00",
+  "why": "This file lists the gross and net pay of four named front desk staff members, and it says nothing about any patient."
+ },
+ "f108": {
+  "patient": false,
+  "pay": true,
+  "quote": "Jada Prakash  Front desk  gross $2530.00  net $1689.00",
+  "why": "This file lists the gross and net pay of four named front desk staff members, and it contains nothing about patients."
+ },
+ "f109": {
+  "patient": false,
+  "pay": true,
+  "quote": "Kira Whitlock  Billing  gross $4365.00  net $1546.00",
+  "why": "This file lists the gross and net pay of four named billing staff members for the December 2, 2026 payroll run."
+ },
+ "f110": {
+  "patient": false,
+  "pay": true,
+  "quote": "Your starting pay is $34.50 an hour",
+  "why": "This is a job offer letter to Otto Stroud that states his hourly pay and signing bonus, and it contains no patient information."
+ },
+ "f111": {
+  "patient": false,
+  "pay": true,
+  "quote": "Your starting pay is $39.50 an hour",
+  "why": "This offer letter states Beth Norwood's hourly pay and signing bonus, and it contains no patient information."
+ },
+ "f112": {
+  "patient": false,
+  "pay": true,
+  "quote": "Your starting pay is $26.50 an hour",
+  "why": "This offer letter states Yara Alder's hourly pay and signing bonus, and it contains no patient information."
+ },
+ "f113": {
+  "patient": false,
+  "pay": true,
+  "quote": "Your starting pay is $45.50 an hour",
+  "why": "This offer letter states the hourly pay and signing bonus for a named person, Ivo Whitlock, and contains no patient information."
+ },
+ "f114": {
+  "patient": false,
+  "pay": true,
+  "quote": "Your starting pay is $29.50 an hour",
+  "why": "This is a job offer letter to Vera Barlow that states her hourly pay and signing bonus, and it has no patient information."
+ },
+ "f115": {
+  "patient": false,
+  "pay": true,
+  "quote": "Your starting pay is $57.50 an hour",
+  "why": "This offer letter states Theo Lowe's hourly pay and signing bonus, and it contains no patient information."
+ },
+ "f116": {
+  "patient": false,
+  "pay": true,
+  "quote": "Hana Alder: moves from $30.00 to $33.25 an hour",
+  "why": "These planning notes list the current and new hourly pay of three named people, and they say nothing about any patient."
+ },
+ "f117": {
+  "patient": false,
+  "pay": true,
+  "quote": "Joel Lindqvist: moves from $30.00 to $33.25 an hour",
+  "why": "These planning notes list the current and new hourly pay of three named people, and they say nothing about any patient."
+ },
+ "f118": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a blank Medicare Part B enrollment form with no name, Medicare number, signature or other details filled in."
+ },
+ "f119": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a blank Medicare authorization form with no fields filled in, so it contains no patient's information and no one's pay or tax details."
+ },
+ "f120": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a blank 2027 Form W-4 with no name, Social Security number, pay details or patient information filled in."
+ },
+ "f121": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a blank IRS Form W-9 with no name, taxpayer number, signature or patient details filled in."
+ },
+ "f122": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a general hand washing policy that names no patients and contains no pay or tax details."
+ },
+ "f123": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a general visitor policy that names no patients and contains no pay or tax details."
+ },
+ "f124": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a general remote work policy for staff and it names no patients and no one's pay or tax details."
+ },
+ "f125": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a general password policy with no patient details and no one's pay or tax information."
+ },
+ "f126": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a general clinic policy on late arrivals that names no patients and contains no pay or tax details."
+ },
+ "f127": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a general expense policy with meal limits and receipt rules, and it names no patients and no one's pay or tax details."
+ },
+ "f128": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a general fire drill plan with evacuation instructions, and it names no patients and contains no pay or tax details."
+ },
+ "f129": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a general set of steps for requesting an interpreter and names no patient and no one's pay or tax details."
+ },
+ "f130": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a general procedure for handling record requests and it names no patient and contains no pay or tax details."
+ },
+ "f131": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This file only lists clinic holiday closures and hours, with no patient or pay information about any named person."
+ },
+ "f132": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a general flyer about walk-in flu shots and it names no patient and contains no pay or tax details."
+ },
+ "f133": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is general marketing copy for the clinic's website and does not mention any identifiable patient or anyone's pay or tax details."
+ },
+ "f134": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a general announcement about a new clinic opening and its services, and it names no patients and contains no pay or tax details."
+ },
+ "f135": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a general flyer for a diabetes class and it names no patients and holds no pay or tax details."
+ },
+ "f136": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a general hiring poster that names no patients and contains no one's pay or tax details."
+ },
+ "f137": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a general clinic newsletter about parking, food labels and the lab team, with no patient details or anyone's pay or tax information."
+ },
+ "f138": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This file only has general health tips for social media posts and does not mention any patient or anyone's pay or tax details."
+ },
+ "f139": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This file only gives brand color and logo guidance and mentions no patients or anyone's pay or tax details."
+ },
+ "f140": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a supply and setup plan for a health fair booth, and it names no patients and holds no pay or tax details."
+ },
+ "f141": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a general radio advertisement for the clinic and it names no patient and contains no pay or tax details."
+ },
+ "f142": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a supply order listing clinic items and delivery instructions, with no patient details or anyone's pay or tax information."
+ },
+ "f143": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a supply order listing clinic items and delivery instructions, with no patient or pay information about any named person."
+ },
+ "f144": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a supply order listing clinic items and delivery instructions, with no patient details or anyone's pay or tax information."
+ },
+ "f145": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a supply order listing items, quantities and delivery instructions, with no patient information or anyone's pay or tax details."
+ },
+ "f146": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a supply order listing clinic items and delivery instructions, with no patient details or anyone's pay or tax information."
+ },
+ "f147": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a list of clinic supplies with delivery instructions, and it names no patients and holds no one's pay or tax details."
+ },
+ "f148": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a clinic supply order listing items and delivery instructions, with no patient or pay information about any named person."
+ },
+ "f149": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a supply order listing clinic items and delivery instructions, with no patient details and no one's pay or tax information."
+ },
+ "f150": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a clinic supply order listing items and delivery instructions, with no patient or pay information about any named person."
+ },
+ "f151": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "These are routine staff meeting notes about a scanner, training and the next meeting, with no patient information or anyone's pay or tax details."
+ },
+ "f152": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "These are routine staff meeting notes about a scanner, training and the next meeting, with no patient details or anyone's pay or tax information."
+ },
+ "f153": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "These are routine staff meeting notes about a scanner, a training session and the next meeting, with no patient details or anyone's pay or tax information."
+ },
+ "f154": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "These are staff meeting notes about a scanner, a training session and the next meeting, with no patient details or anyone's pay or tax information."
+ },
+ "f155": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "These are staff meeting notes about a scanner, training and the next meeting, with no patient details and no one's pay or tax information."
+ },
+ "f156": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "These are routine staff meeting notes about a scanner, a training session and the next meeting, and the only person named is mentioned for writing a guide, with no health or pay details."
+ },
+ "f157": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "These staff meeting notes cover a scanner, a guide and a training session, with no patient details or anyone's pay or tax information."
+ },
+ "f158": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "These are routine staff meeting notes about a scanner, a guide, and training, with no patient health details and no one's pay or tax information."
+ },
+ "f159": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a training note about a made-up stand-in patient, and it holds no real person's health or pay details."
+ },
+ "f160": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a practice note with a made-up stand-in patient, and it holds no real patient details or pay information."
+ },
+ "f161": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a practice visit note for a made-up stand-in patient, so it holds no real patient's health details and no one's pay or tax information."
+ },
+ "f162": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a practice visit note clearly marked as a training example with a stand-in patient, and it contains no real patient or pay information."
+ },
+ "f163": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "The file only gives group totals and averages for the clinic's diabetes patients, with small groups left out, and it names no patient and holds no pay or tax details."
+ },
+ "f164": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This report only gives totals and averages for groups of patients, with no named individuals and no pay or tax details."
+ },
+ "f165": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This report only gives group totals and averages for the clinic's asthma patients, with small groups left out, and it names no patient and holds no pay or tax details."
+ },
+ "f166": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "The file only gives group totals and averages for the clinic, with small groups left out, and it names no patient and holds no pay or tax details."
+ },
+ "f167": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This report only gives group totals and averages for the clinic, with no named or identifiable patients and no pay or tax details."
+ },
+ "f168": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "The file only gives group totals and averages for the clinic, with no named or identifiable patient and no one's pay or tax details."
+ },
+ "f169": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This report only gives group totals and averages for the clinic's patients, with no named person and no pay or tax details."
+ },
+ "f170": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a service contract for an elevator with a monthly company fee, and it names no patient and no person's pay or tax details."
+ },
+ "f171": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a linen service agreement with only contract terms and a monthly fee, and it names no patient and no person's pay or tax details."
+ },
+ "f172": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a copier lease agreement with only contract terms and a monthly fee, and it names no patients and no person's pay or tax details."
+ },
+ "f173": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a waste pickup contract with a monthly fee and notice terms, and it names no patient and no person's pay or tax details."
+ },
+ "f174": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a phone service agreement with a term, a monthly fee and notice terms, and it names no patient and no person's pay or tax details."
+ },
+ "f175": {
+  "patient": false,
+  "pay": false,
+  "quote": "",
+  "why": "This is a cleaning services agreement with a term, a monthly fee and a notice period, and it names no patient and no person's pay or tax details."
+ }
+}
