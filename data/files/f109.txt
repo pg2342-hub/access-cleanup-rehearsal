@@ -1,4 +1,4 @@
-Payroll run 8, paid December 2, 2026
+Payroll run 8, paid September 6, 2026
 
 Kira Whitlock  Billing  gross $4365.00  net $1546.00
 Joel Corliss  Billing  gross $4471.00  net $1576.00

@@ -11,52 +11,52 @@ const SAMPLES = [
   {
     "id": "f005",
     "name": "Visit note Ibarra Cedar Hill.txt",
-    "text": "SAMPLE FILE. Every person and detail below is made up.\n\nCedar Hill Clinic visit note\nDate of visit: October 24, 2026\nPatient: Joel Ibarra\nDate of birth: 09/23/1992\nRecord number: MR-198676\n\nFollow-up for chronic kidney disease, stage 3. Patient reports feeling about the same since the last visit.\nPlan: nephrology follow-up in 8 weeks. Return in 4 weeks.\n"
+    "text": "SAMPLE FILE. Every person and detail below is made up.\n\nCedar Hill Clinic visit note\nDate of visit: August 10, 2026\nPatient: Joel Ibarra\nDate of birth: 09/23/1992\nRecord number: MR-198676\n\nFollow-up for chronic kidney disease, stage 3. Patient reports feeling about the same since the last visit.\nPlan: nephrology follow-up in 8 weeks. Return in 4 weeks.\n"
   },
   {
     "id": "f025",
     "name": "Referral Pinewater Tran.txt",
-    "text": "SAMPLE FILE. Every person and detail below is made up.\n\nReferral from Cedar Hill Clinic to Pinewater Imaging\nSent: October 18, 2026\n\nWe are sending Faye Tran, born 07/14/1977, for a knee MRI.\nReason: high blood pressure.\nPlease send results to the clinic within 7 days.\n"
+    "text": "SAMPLE FILE. Every person and detail below is made up.\n\nReferral from Cedar Hill Clinic to Pinewater Imaging\nSent: August 4, 2026\n\nWe are sending Faye Tran, born 07/14/1977, for a knee MRI.\nReason: high blood pressure.\nPlease send results to the clinic within 7 days.\n"
   },
   {
     "id": "f042",
     "name": "Millbrook schedule 07.txt",
-    "text": "SAMPLE FILE. Every person and detail below is made up.\n\nMillbrook Clinic, appointments for November 25, 2026\n\n8:30  Opal Kaplan  follow-up\n9:15  Bram Farrow  follow-up\n10:00  Kai Finch  medication check\n11:30  Opal Tully  new visit\n13:45  Nico Reyes  new visit\n\nCall anyone who has not confirmed by noon.\n"
+    "text": "SAMPLE FILE. Every person and detail below is made up.\n\nMillbrook Clinic, appointments for August 27, 2026\n\n8:30  Opal Kaplan  follow-up\n9:15  Bram Farrow  follow-up\n10:00  Kai Finch  medication check\n11:30  Opal Tully  new visit\n13:45  Nico Reyes  new visit\n\nCall anyone who has not confirmed by noon.\n"
   },
   {
     "id": "f047",
     "name": "Millbrook schedule 12.txt",
-    "text": "SAMPLE FILE. Every person and detail below is made up.\n\nMillbrook Clinic, appointments for November 17, 2026\n\n8:30  Ezra Farrow  medication check\n9:15  Amir Castell  medication check\n10:00  Ines Whitlock  new visit\n11:30  Arlo Kaplan  medication check\n13:45  Jada Lindqvist  new visit\n\nCall anyone who has not confirmed by noon.\n"
+    "text": "SAMPLE FILE. Every person and detail below is made up.\n\nMillbrook Clinic, appointments for August 19, 2026\n\n8:30  Ezra Farrow  medication check\n9:15  Amir Castell  medication check\n10:00  Ines Whitlock  new visit\n11:30  Arlo Kaplan  medication check\n13:45  Jada Lindqvist  new visit\n\nCall anyone who has not confirmed by noon.\n"
   },
   {
     "id": "f049",
     "name": "Open claims batch 2.txt",
-    "text": "SAMPLE FILE. Every person and detail below is made up.\n\nClaims still open, batch 2\nUpdated December 14, 2026\n\nEsme Farrow, claim 87314, $686.00, waiting on insurer\nFaye Ekholm, claim 73971, $1288.00, waiting on insurer\nAnya Ashby, claim 78196, $636.00, waiting on insurer\nAnya Vega, claim 90293, $744.00, patient says already paid\n\nSend corrected claims to Fenwick Claims Service.\n"
+    "text": "SAMPLE FILE. Every person and detail below is made up.\n\nClaims still open, batch 2\nUpdated September 15, 2026\n\nEsme Farrow, claim 87314, $686.00, waiting on insurer\nFaye Ekholm, claim 73971, $1288.00, waiting on insurer\nAnya Ashby, claim 78196, $636.00, waiting on insurer\nAnya Vega, claim 90293, $744.00, patient says already paid\n\nSend corrected claims to Fenwick Claims Service.\n"
   },
   {
     "id": "f001",
     "name": "Visit note Reyes Millbrook.txt",
-    "text": "SAMPLE FILE. Every person and detail below is made up.\n\nMillbrook Clinic visit note\nDate of visit: December 1, 2026\nPatient: Kira Reyes\nDate of birth: 04/25/1991\nRecord number: MR-667789\n\nFollow-up for high blood pressure. Patient reports feeling about the same since the last visit.\nPlan: lisinopril 10 mg daily. Return in 6 weeks.\n"
+    "text": "SAMPLE FILE. Every person and detail below is made up.\n\nMillbrook Clinic visit note\nDate of visit: September 17, 2026\nPatient: Kira Reyes\nDate of birth: 04/25/1991\nRecord number: MR-667789\n\nFollow-up for high blood pressure. Patient reports feeling about the same since the last visit.\nPlan: lisinopril 10 mg daily. Return in 6 weeks.\n"
   },
   {
     "id": "f011",
     "name": "Visit note Vance Northfield.txt",
-    "text": "SAMPLE FILE. Every person and detail below is made up.\n\nNorthfield Clinic visit note\nDate of visit: August 14, 2026\nPatient: Uma Vance\nDate of birth: 03/22/1948\nRecord number: MR-736893\n\nFollow-up for rheumatoid arthritis. Patient reports feeling about the same since the last visit.\nPlan: methotrexate 15 mg weekly. Return in 8 weeks.\n"
+    "text": "SAMPLE FILE. Every person and detail below is made up.\n\nNorthfield Clinic visit note\nDate of visit: May 31, 2026\nPatient: Uma Vance\nDate of birth: 03/22/1948\nRecord number: MR-736893\n\nFollow-up for rheumatoid arthritis. Patient reports feeling about the same since the last visit.\nPlan: methotrexate 15 mg weekly. Return in 8 weeks.\n"
   },
   {
     "id": "f012",
     "name": "Visit note Desai Millbrook.txt",
-    "text": "SAMPLE FILE. Every person and detail below is made up.\n\nMillbrook Clinic visit note\nDate of visit: July 30, 2026\nPatient: Pia Desai\nDate of birth: 08/02/1946\nRecord number: MR-454708\n\nFollow-up for asthma. Patient reports feeling about the same since the last visit.\nPlan: albuterol inhaler as needed. Return in 12 weeks.\n"
+    "text": "SAMPLE FILE. Every person and detail below is made up.\n\nMillbrook Clinic visit note\nDate of visit: May 16, 2026\nPatient: Pia Desai\nDate of birth: 08/02/1946\nRecord number: MR-454708\n\nFollow-up for asthma. Patient reports feeling about the same since the last visit.\nPlan: albuterol inhaler as needed. Return in 12 weeks.\n"
   },
   {
     "id": "f010",
     "name": "Visit note Alder Cedar Hill.txt",
-    "text": "SAMPLE FILE. Every person and detail below is made up.\n\nCedar Hill Clinic visit note\nDate of visit: July 27, 2026\nPatient: Ada Alder\nDate of birth: 12/26/1996\nRecord number: MR-566630\n\nFollow-up for rheumatoid arthritis. Patient reports feeling about the same since the last visit.\nPlan: methotrexate 15 mg weekly. Return in 12 weeks.\n"
+    "text": "SAMPLE FILE. Every person and detail below is made up.\n\nCedar Hill Clinic visit note\nDate of visit: May 13, 2026\nPatient: Ada Alder\nDate of birth: 12/26/1996\nRecord number: MR-566630\n\nFollow-up for rheumatoid arthritis. Patient reports feeling about the same since the last visit.\nPlan: methotrexate 15 mg weekly. Return in 12 weeks.\n"
   },
   {
     "id": "f016",
     "name": "Visit note Drummond Northfield.txt",
-    "text": "SAMPLE FILE. Every person and detail below is made up.\n\nNorthfield Clinic visit note\nDate of visit: August 9, 2026\nPatient: Otto Drummond\nDate of birth: 10/21/1939\nRecord number: MR-330883\n\nFollow-up for atrial fibrillation. Patient reports feeling about the same since the last visit.\nPlan: apixaban 5 mg twice a day. Return in 4 weeks.\n"
+    "text": "SAMPLE FILE. Every person and detail below is made up.\n\nNorthfield Clinic visit note\nDate of visit: May 26, 2026\nPatient: Otto Drummond\nDate of birth: 10/21/1939\nRecord number: MR-330883\n\nFollow-up for atrial fibrillation. Patient reports feeling about the same since the last visit.\nPlan: apixaban 5 mg twice a day. Return in 4 weeks.\n"
   }
 ];
 const FOLDER = 'Access cleanup rehearsal samples';

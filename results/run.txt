@@ -1,4 +1,4 @@
-# arguments for scripts/read_files.py, one run per line
+# arguments for scripts/read_files.py, one run per line. Second pass: file dates moved before the history window
 run1
 run2
 run3

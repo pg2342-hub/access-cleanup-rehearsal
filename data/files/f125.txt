@@ -1,5 +1,5 @@
 Password policy
 Marlow Ridge Health
-Last reviewed November 21, 2025
+Last reviewed November 16, 2025
 
 Use at least 14 characters. Never reuse a password from another site. Report lost phones the same day.

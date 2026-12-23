@@ -2042,7 +2042,7 @@
    "name": "Visit note Reyes Millbrook.txt",
    "dept": "Nursing",
    "owner": "nico.underhill@marlowridge.example",
-   "text": "Millbrook Clinic visit note\nDate of visit: December 1, 2026\nPatient: Kira Reyes\nDate of birth: 04/25/1991\nRecord number: MR-667789\n\nFollow-up for high blood pressure. Patient reports feeling about the same since the last visit.\nPlan: lisinopril 10 mg daily. Return in 6 weeks.",
+   "text": "Millbrook Clinic visit note\nDate of visit: September 17, 2026\nPatient: Kira Reyes\nDate of birth: 04/25/1991\nRecord number: MR-667789\n\nFollow-up for high blood pressure. Patient reports feeling about the same since the last visit.\nPlan: lisinopril 10 mg daily. Return in 6 weeks.",
    "form": null,
    "truth": {
     "patient": true,
@@ -2229,7 +2229,7 @@
    "name": "Visit note Farrow Harbor Street.txt",
    "dept": "Clinics",
    "owner": "quinn.dalton@marlowridge.example",
-   "text": "Harbor Street Clinic visit note\nDate of visit: October 24, 2026\nPatient: Gia Farrow\nDate of birth: 09/01/1961\nRecord number: MR-421066\n\nFollow-up for atrial fibrillation. Patient reports feeling about the same since the last visit.\nPlan: apixaban 5 mg twice a day. Return in 4 weeks.",
+   "text": "Harbor Street Clinic visit note\nDate of visit: August 10, 2026\nPatient: Gia Farrow\nDate of birth: 09/01/1961\nRecord number: MR-421066\n\nFollow-up for atrial fibrillation. Patient reports feeling about the same since the last visit.\nPlan: apixaban 5 mg twice a day. Return in 4 weeks.",
    "form": null,
    "truth": {
     "patient": true,
@@ -2351,7 +2351,7 @@
    "name": "Visit note Rasmus Harbor Street.txt",
    "dept": "Nursing",
    "owner": "vera.pell@marlowridge.example",
-   "text": "Harbor Street Clinic visit note\nDate of visit: August 12, 2026\nPatient: Jada Rasmus\nDate of birth: 09/25/2003\nRecord number: MR-335996\n\nFollow-up for type 2 diabetes. Patient reports feeling about the same since the last visit.\nPlan: metformin 500 mg twice a day. Return in 4 weeks.",
+   "text": "Harbor Street Clinic visit note\nDate of visit: May 29, 2026\nPatient: Jada Rasmus\nDate of birth: 09/25/2003\nRecord number: MR-335996\n\nFollow-up for type 2 diabetes. Patient reports feeling about the same since the last visit.\nPlan: metformin 500 mg twice a day. Return in 4 weeks.",
    "form": null,
    "truth": {
     "patient": true,
@@ -2458,7 +2458,7 @@
    "name": "Visit note Joshi Harbor Street.txt",
    "dept": "Clinics",
    "owner": "uma.ingram@marlowridge.example",
-   "text": "Harbor Street Clinic visit note\nDate of visit: September 9, 2026\nPatient: Ines Joshi\nDate of birth: 09/06/1950\nRecord number: MR-243176\n\nFollow-up for chronic kidney disease, stage 3. Patient reports feeling about the same since the last visit.\nPlan: nephrology follow-up in 8 weeks. Return in 8 weeks.",
+   "text": "Harbor Street Clinic visit note\nDate of visit: June 26, 2026\nPatient: Ines Joshi\nDate of birth: 09/06/1950\nRecord number: MR-243176\n\nFollow-up for chronic kidney disease, stage 3. Patient reports feeling about the same since the last visit.\nPlan: nephrology follow-up in 8 weeks. Return in 8 weeks.",
    "form": null,
    "truth": {
     "patient": true,
@@ -2590,7 +2590,7 @@
    "name": "Visit note Ibarra Cedar Hill.txt",
    "dept": "Nursing",
    "owner": "bram.abbas@marlowridge.example",
-   "text": "Cedar Hill Clinic visit note\nDate of visit: October 24, 2026\nPatient: Joel Ibarra\nDate of birth: 09/23/1992\nRecord number: MR-198676\n\nFollow-up for chronic kidney disease, stage 3. Patient reports feeling about the same since the last visit.\nPlan: nephrology follow-up in 8 weeks. Return in 4 weeks.",
+   "text": "Cedar Hill Clinic visit note\nDate of visit: August 10, 2026\nPatient: Joel Ibarra\nDate of birth: 09/23/1992\nRecord number: MR-198676\n\nFollow-up for chronic kidney disease, stage 3. Patient reports feeling about the same since the last visit.\nPlan: nephrology follow-up in 8 weeks. Return in 4 weeks.",
    "form": null,
    "truth": {
     "patient": true,
@@ -2797,7 +2797,7 @@
    "name": "Visit note Gupta Eastgate.txt",
    "dept": "Clinics",
    "owner": "lars.lowe@marlowridge.example",
-   "text": "Eastgate Clinic visit note\nDate of visit: August 8, 2026\nPatient: Gia Gupta\nDate of birth: 12/08/1992\nRecord number: MR-845384\n\nFollow-up for high blood pressure. Patient reports feeling about the same since the last visit.\nPlan: lisinopril 10 mg daily. Return in 4 weeks.",
+   "text": "Eastgate Clinic visit note\nDate of visit: May 25, 2026\nPatient: Gia Gupta\nDate of birth: 12/08/1992\nRecord number: MR-845384\n\nFollow-up for high blood pressure. Patient reports feeling about the same since the last visit.\nPlan: lisinopril 10 mg daily. Return in 4 weeks.",
    "form": null,
    "truth": {
     "patient": true,
@@ -3044,7 +3044,7 @@
    "name": "Visit note Okafor Harbor Street.txt",
    "dept": "Nursing",
    "owner": "noor.whitlock@marlowridge.example",
-   "text": "Harbor Street Clinic visit note\nDate of visit: September 14, 2026\nPatient: Finn Okafor\nDate of birth: 10/03/1955\nRecord number: MR-349420\n\nFollow-up for high blood pressure. Patient reports feeling about the same since the last visit.\nPlan: lisinopril 10 mg daily. Return in 6 weeks.",
+   "text": "Harbor Street Clinic visit note\nDate of visit: July 1, 2026\nPatient: Finn Okafor\nDate of birth: 10/03/1955\nRecord number: MR-349420\n\nFollow-up for high blood pressure. Patient reports feeling about the same since the last visit.\nPlan: lisinopril 10 mg daily. Return in 6 weeks.",
    "form": null,
    "truth": {
     "patient": true,
@@ -3151,7 +3151,7 @@
    "name": "Visit note Moss Millbrook.txt",
    "dept": "Nursing",
    "owner": "elio.ibarra@marlowridge.example",
-   "text": "Millbrook Clinic visit note\nDate of visit: November 16, 2026\nPatient: Luca Moss\nDate of birth: 12/04/1967\nRecord number: MR-980529\n\nFollow-up for rheumatoid arthritis. Patient reports feeling about the same since the last visit.\nPlan: methotrexate 15 mg weekly. Return in 12 weeks.",
+   "text": "Millbrook Clinic visit note\nDate of visit: September 2, 2026\nPatient: Luca Moss\nDate of birth: 12/04/1967\nRecord number: MR-980529\n\nFollow-up for rheumatoid arthritis. Patient reports feeling about the same since the last visit.\nPlan: methotrexate 15 mg weekly. Return in 12 weeks.",
    "form": null,
    "truth": {
     "patient": true,
@@ -3233,7 +3233,7 @@
    "name": "Visit note Osei Cedar Hill.txt",
    "dept": "Nursing",
    "owner": "ezra.hale@marlowridge.example",
-   "text": "Cedar Hill Clinic visit note\nDate of visit: August 27, 2026\nPatient: Ivo Osei\nDate of birth: 01/01/1959\nRecord number: MR-109290\n\nFollow-up for asthma. Patient reports feeling about the same since the last visit.\nPlan: albuterol inhaler as needed. Return in 4 weeks.",
+   "text": "Cedar Hill Clinic visit note\nDate of visit: June 13, 2026\nPatient: Ivo Osei\nDate of birth: 01/01/1959\nRecord number: MR-109290\n\nFollow-up for asthma. Patient reports feeling about the same since the last visit.\nPlan: albuterol inhaler as needed. Return in 4 weeks.",
    "form": null,
    "truth": {
     "patient": true,
@@ -3435,7 +3435,7 @@
    "name": "Visit note Alder Cedar Hill.txt",
    "dept": "Nursing",
    "owner": "vera.pell@marlowridge.example",
-   "text": "Cedar Hill Clinic visit note\nDate of visit: July 27, 2026\nPatient: Ada Alder\nDate of birth: 12/26/1996\nRecord number: MR-566630\n\nFollow-up for rheumatoid arthritis. Patient reports feeling about the same since the last visit.\nPlan: methotrexate 15 mg weekly. Return in 12 weeks.",
+   "text": "Cedar Hill Clinic visit note\nDate of visit: May 13, 2026\nPatient: Ada Alder\nDate of birth: 12/26/1996\nRecord number: MR-566630\n\nFollow-up for rheumatoid arthritis. Patient reports feeling about the same since the last visit.\nPlan: methotrexate 15 mg weekly. Return in 12 weeks.",
    "form": null,
    "truth": {
     "patient": true,
@@ -3747,7 +3747,7 @@
    "name": "Visit note Vance Northfield.txt",
    "dept": "Nursing",
    "owner": "dev.abbas@marlowridge.example",
-   "text": "Northfield Clinic visit note\nDate of visit: August 14, 2026\nPatient: Uma Vance\nDate of birth: 03/22/1948\nRecord number: MR-736893\n\nFollow-up for rheumatoid arthritis. Patient reports feeling about the same since the last visit.\nPlan: methotrexate 15 mg weekly. Return in 8 weeks.",
+   "text": "Northfield Clinic visit note\nDate of visit: May 31, 2026\nPatient: Uma Vance\nDate of birth: 03/22/1948\nRecord number: MR-736893\n\nFollow-up for rheumatoid arthritis. Patient reports feeling about the same since the last visit.\nPlan: methotrexate 15 mg weekly. Return in 8 weeks.",
    "form": null,
    "truth": {
     "patient": true,
@@ -3869,7 +3869,7 @@
    "name": "Visit note Desai Millbrook.txt",
    "dept": "Clinics",
    "owner": "esme.kaplan@marlowridge.example",
-   "text": "Millbrook Clinic visit note\nDate of visit: July 30, 2026\nPatient: Pia Desai\nDate of birth: 08/02/1946\nRecord number: MR-454708\n\nFollow-up for asthma. Patient reports feeling about the same since the last visit.\nPlan: albuterol inhaler as needed. Return in 12 weeks.",
+   "text": "Millbrook Clinic visit note\nDate of visit: May 16, 2026\nPatient: Pia Desai\nDate of birth: 08/02/1946\nRecord number: MR-454708\n\nFollow-up for asthma. Patient reports feeling about the same since the last visit.\nPlan: albuterol inhaler as needed. Return in 12 weeks.",
    "form": null,
    "truth": {
     "patient": true,
@@ -4086,7 +4086,7 @@
    "name": "Visit note Norwood Eastgate.txt",
    "dept": "Clinics",
    "owner": "gus.vance@marlowridge.example",
-   "text": "Eastgate Clinic visit note\nDate of visit: August 10, 2026\nPatient: Elio Norwood\nDate of birth: 06/22/1940\nRecord number: MR-106583\n\nFollow-up for atrial fibrillation. Patient reports feeling about the same since the last visit.\nPlan: apixaban 5 mg twice a day. Return in 8 weeks.",
+   "text": "Eastgate Clinic visit note\nDate of visit: May 27, 2026\nPatient: Elio Norwood\nDate of birth: 06/22/1940\nRecord number: MR-106583\n\nFollow-up for atrial fibrillation. Patient reports feeling about the same since the last visit.\nPlan: apixaban 5 mg twice a day. Return in 8 weeks.",
    "form": null,
    "truth": {
     "patient": true,
@@ -4258,7 +4258,7 @@
    "name": "Visit note Zeller Cedar Hill.txt",
    "dept": "Nursing",
    "owner": "gus.stroud@marlowridge.example",
-   "text": "Cedar Hill Clinic visit note\nDate of visit: October 26, 2026\nPatient: Esme Zeller\nDate of birth: 04/04/1994\nRecord number: MR-699292\n\nFollow-up for type 2 diabetes. Patient reports feeling about the same since the last visit.\nPlan: metformin 500 mg twice a day. Return in 4 weeks.",
+   "text": "Cedar Hill Clinic visit note\nDate of visit: August 12, 2026\nPatient: Esme Zeller\nDate of birth: 04/04/1994\nRecord number: MR-699292\n\nFollow-up for type 2 diabetes. Patient reports feeling about the same since the last visit.\nPlan: metformin 500 mg twice a day. Return in 4 weeks.",
    "form": null,
    "truth": {
     "patient": true,
@@ -4520,7 +4520,7 @@
    "name": "Visit note Bishop Cedar Hill.txt",
    "dept": "Nursing",
    "owner": "arlo.cho@marlowridge.example",
-   "text": "Cedar Hill Clinic visit note\nDate of visit: August 29, 2026\nPatient: Luca Bishop\nDate of birth: 03/26/1992\nRecord number: MR-628107\n\nFollow-up for atrial fibrillation. Patient reports feeling about the same since the last visit.\nPlan: apixaban 5 mg twice a day. Return in 12 weeks.",
+   "text": "Cedar Hill Clinic visit note\nDate of visit: June 15, 2026\nPatient: Luca Bishop\nDate of birth: 03/26/1992\nRecord number: MR-628107\n\nFollow-up for atrial fibrillation. Patient reports feeling about the same since the last visit.\nPlan: apixaban 5 mg twice a day. Return in 12 weeks.",
    "form": null,
    "truth": {
     "patient": true,
@@ -4627,7 +4627,7 @@
    "name": "Visit note Drummond Northfield.txt",
    "dept": "Nursing",
    "owner": "pia.barlow@marlowridge.example",
-   "text": "Northfield Clinic visit note\nDate of visit: August 9, 2026\nPatient: Otto Drummond\nDate of birth: 10/21/1939\nRecord number: MR-330883\n\nFollow-up for atrial fibrillation. Patient reports feeling about the same since the last visit.\nPlan: apixaban 5 mg twice a day. Return in 4 weeks.",
+   "text": "Northfield Clinic visit note\nDate of visit: May 26, 2026\nPatient: Otto Drummond\nDate of birth: 10/21/1939\nRecord number: MR-330883\n\nFollow-up for atrial fibrillation. Patient reports feeling about the same since the last visit.\nPlan: apixaban 5 mg twice a day. Return in 4 weeks.",
    "form": null,
    "truth": {
     "patient": true,
@@ -4874,7 +4874,7 @@
    "name": "Visit note Kaplan Northfield.txt",
    "dept": "Nursing",
    "owner": "wade.sandoval@marlowridge.example",
-   "text": "Northfield Clinic visit note\nDate of visit: November 30, 2026\nPatient: Kai Kaplan\nDate of birth: 02/18/1989\nRecord number: MR-396746\n\nFollow-up for rheumatoid arthritis. Patient reports feeling about the same since the last visit.\nPlan: methotrexate 15 mg weekly. Return in 6 weeks.",
+   "text": "Northfield Clinic visit note\nDate of visit: September 16, 2026\nPatient: Kai Kaplan\nDate of birth: 02/18/1989\nRecord number: MR-396746\n\nFollow-up for rheumatoid arthritis. Patient reports feeling about the same since the last visit.\nPlan: methotrexate 15 mg weekly. Return in 6 weeks.",
    "form": null,
    "truth": {
     "patient": true,
@@ -5076,7 +5076,7 @@
    "name": "Visit note Lowe Cedar Hill.txt",
    "dept": "Nursing",
    "owner": "dev.jarvis@marlowridge.example",
-   "text": "Cedar Hill Clinic visit note\nDate of visit: August 4, 2026\nPatient: Dev Lowe\nDate of birth: 07/17/1983\nRecord number: MR-837824\n\nFollow-up for depression. Patient reports feeling about the same since the last visit.\nPlan: sertraline 50 mg daily. Return in 12 weeks.",
+   "text": "Cedar Hill Clinic visit note\nDate of visit: May 21, 2026\nPatient: Dev Lowe\nDate of birth: 07/17/1983\nRecord number: MR-837824\n\nFollow-up for depression. Patient reports feeling about the same since the last visit.\nPlan: sertraline 50 mg daily. Return in 12 weeks.",
    "form": null,
    "truth": {
     "patient": true,
@@ -5328,7 +5328,7 @@
    "name": "Visit note Cho Eastgate.txt",
    "dept": "Clinics",
    "owner": "cole.yates@marlowridge.example",
-   "text": "Eastgate Clinic visit note\nDate of visit: July 27, 2026\nPatient: Edie Cho\nDate of birth: 03/26/1947\nRecord number: MR-433259\n\nFollow-up for depression. Patient reports feeling about the same since the last visit.\nPlan: sertraline 50 mg daily. Return in 8 weeks.",
+   "text": "Eastgate Clinic visit note\nDate of visit: May 13, 2026\nPatient: Edie Cho\nDate of birth: 03/26/1947\nRecord number: MR-433259\n\nFollow-up for depression. Patient reports feeling about the same since the last visit.\nPlan: sertraline 50 mg daily. Return in 8 weeks.",
    "form": null,
    "truth": {
     "patient": true,
@@ -5530,7 +5530,7 @@
    "name": "Visit note Rasmus Northfield.txt",
    "dept": "Clinics",
    "owner": "sana.prakash@marlowridge.example",
-   "text": "Northfield Clinic visit note\nDate of visit: July 18, 2026\nPatient: Ivo Rasmus\nDate of birth: 10/17/2002\nRecord number: MR-740937\n\nFollow-up for migraine. Patient reports feeling about the same since the last visit.\nPlan: sumatriptan 50 mg as needed. Return in 12 weeks.",
+   "text": "Northfield Clinic visit note\nDate of visit: May 4, 2026\nPatient: Ivo Rasmus\nDate of birth: 10/17/2002\nRecord number: MR-740937\n\nFollow-up for migraine. Patient reports feeling about the same since the last visit.\nPlan: sumatriptan 50 mg as needed. Return in 12 weeks.",
    "form": null,
    "truth": {
     "patient": true,
@@ -5742,7 +5742,7 @@
    "name": "Referral Pinewater Tully.txt",
    "dept": "Clinics",
    "owner": "opal.ibarra@marlowridge.example",
-   "text": "Referral from Cedar Hill Clinic to Pinewater Imaging\nSent: July 16, 2026\n\nWe are sending Arlo Tully, born 11/18/1991, for a stress test.\nReason: depression.\nPlease send results to the clinic within 5 days.",
+   "text": "Referral from Cedar Hill Clinic to Pinewater Imaging\nSent: May 2, 2026\n\nWe are sending Arlo Tully, born 11/18/1991, for a stress test.\nReason: depression.\nPlease send results to the clinic within 5 days.",
    "form": null,
    "truth": {
     "patient": true,
@@ -5884,7 +5884,7 @@
    "name": "Referral Pinewater Whitlock.txt",
    "dept": "Clinics",
    "owner": "sana.prakash@marlowridge.example",
-   "text": "Referral from Harbor Street Clinic to Pinewater Imaging\nSent: September 19, 2026\n\nWe are sending Arlo Whitlock, born 04/12/1986, for an echocardiogram.\nReason: rheumatoid arthritis.\nPlease send results to the clinic within 7 days.",
+   "text": "Referral from Harbor Street Clinic to Pinewater Imaging\nSent: July 6, 2026\n\nWe are sending Arlo Whitlock, born 04/12/1986, for an echocardiogram.\nReason: rheumatoid arthritis.\nPlease send results to the clinic within 7 days.",
    "form": null,
    "truth": {
     "patient": true,
@@ -5956,7 +5956,7 @@
    "name": "Referral Pinewater Ashby.txt",
    "dept": "Clinics",
    "owner": "yara.stroud@marlowridge.example",
-   "text": "Referral from Millbrook Clinic to Pinewater Imaging\nSent: August 23, 2026\n\nWe are sending Yara Ashby, born 08/06/1999, for a stress test.\nReason: chronic kidney disease, stage 3.\nPlease send results to the clinic within 10 days.",
+   "text": "Referral from Millbrook Clinic to Pinewater Imaging\nSent: June 9, 2026\n\nWe are sending Yara Ashby, born 08/06/1999, for a stress test.\nReason: chronic kidney disease, stage 3.\nPlease send results to the clinic within 10 days.",
    "form": null,
    "truth": {
     "patient": true,
@@ -6173,7 +6173,7 @@
    "name": "Referral Pinewater Ibarra.txt",
    "dept": "Clinics",
    "owner": "rory.zeller@marlowridge.example",
-   "text": "Referral from Millbrook Clinic to Pinewater Imaging\nSent: September 25, 2026\n\nWe are sending Cole Ibarra, born 09/24/1984, for a sleep study.\nReason: asthma.\nPlease send results to the clinic within 10 days.",
+   "text": "Referral from Millbrook Clinic to Pinewater Imaging\nSent: July 12, 2026\n\nWe are sending Cole Ibarra, born 09/24/1984, for a sleep study.\nReason: asthma.\nPlease send results to the clinic within 10 days.",
    "form": null,
    "truth": {
     "patient": true,
@@ -6260,7 +6260,7 @@
    "name": "Referral Pinewater Tran.txt",
    "dept": "Clinics",
    "owner": "luca.mercado@marlowridge.example",
-   "text": "Referral from Cedar Hill Clinic to Pinewater Imaging\nSent: October 18, 2026\n\nWe are sending Faye Tran, born 07/14/1977, for a knee MRI.\nReason: high blood pressure.\nPlease send results to the clinic within 7 days.",
+   "text": "Referral from Cedar Hill Clinic to Pinewater Imaging\nSent: August 4, 2026\n\nWe are sending Faye Tran, born 07/14/1977, for a knee MRI.\nReason: high blood pressure.\nPlease send results to the clinic within 7 days.",
    "form": null,
    "truth": {
     "patient": true,
@@ -6462,7 +6462,7 @@
    "name": "Referral Orchard Abbas.txt",
    "dept": "Clinics",
    "owner": "kira.sandoval@marlowridge.example",
-   "text": "Referral from Eastgate Clinic to Orchard Bend Cardiology\nSent: August 8, 2026\n\nWe are sending Mara Abbas, born 07/16/1979, for a sleep study.\nReason: type 2 diabetes.\nPlease send results to the clinic within 7 days.",
+   "text": "Referral from Eastgate Clinic to Orchard Bend Cardiology\nSent: May 25, 2026\n\nWe are sending Mara Abbas, born 07/16/1979, for a sleep study.\nReason: type 2 diabetes.\nPlease send results to the clinic within 7 days.",
    "form": null,
    "truth": {
     "patient": true,
@@ -6724,7 +6724,7 @@
    "name": "Referral Orchard Jarvis.txt",
    "dept": "Clinics",
    "owner": "ezra.okafor@marlowridge.example",
-   "text": "Referral from Northfield Clinic to Orchard Bend Cardiology\nSent: October 7, 2026\n\nWe are sending Bram Jarvis, born 09/04/1966, for a knee MRI.\nReason: depression.\nPlease send results to the clinic within 10 days.",
+   "text": "Referral from Northfield Clinic to Orchard Bend Cardiology\nSent: July 24, 2026\n\nWe are sending Bram Jarvis, born 09/04/1966, for a knee MRI.\nReason: depression.\nPlease send results to the clinic within 10 days.",
    "form": null,
    "truth": {
     "patient": true,
@@ -6901,7 +6901,7 @@
    "name": "Referral Orchard Wren.txt",
    "dept": "Clinics",
    "owner": "vera.eaves@marlowridge.example",
-   "text": "Referral from Harbor Street Clinic to Orchard Bend Cardiology\nSent: September 1, 2026\n\nWe are sending Gia Wren, born 07/02/1970, for a lumbar spine MRI.\nReason: asthma.\nPlease send results to the clinic within 10 days.",
+   "text": "Referral from Harbor Street Clinic to Orchard Bend Cardiology\nSent: June 18, 2026\n\nWe are sending Gia Wren, born 07/02/1970, for a lumbar spine MRI.\nReason: asthma.\nPlease send results to the clinic within 10 days.",
    "form": null,
    "truth": {
     "patient": true,
@@ -7143,7 +7143,7 @@
    "name": "Referral Pinewater Kaplan.txt",
    "dept": "Clinics",
    "owner": "luca.ingram@marlowridge.example",
-   "text": "Referral from Harbor Street Clinic to Pinewater Imaging\nSent: October 1, 2026\n\nWe are sending Ines Kaplan, born 07/07/1964, for a lumbar spine MRI.\nReason: type 2 diabetes.\nPlease send results to the clinic within 10 days.",
+   "text": "Referral from Harbor Street Clinic to Pinewater Imaging\nSent: July 18, 2026\n\nWe are sending Ines Kaplan, born 07/07/1964, for a lumbar spine MRI.\nReason: type 2 diabetes.\nPlease send results to the clinic within 10 days.",
    "form": null,
    "truth": {
     "patient": true,
@@ -7355,7 +7355,7 @@
    "name": "Referral Orchard Quill.txt",
    "dept": "Clinics",
    "owner": "vera.eaves@marlowridge.example",
-   "text": "Referral from Cedar Hill Clinic to Orchard Bend Cardiology\nSent: October 17, 2026\n\nWe are sending Vera Quill, born 09/24/1971, for a lumbar spine MRI.\nReason: migraine.\nPlease send results to the clinic within 10 days.",
+   "text": "Referral from Cedar Hill Clinic to Orchard Bend Cardiology\nSent: August 3, 2026\n\nWe are sending Vera Quill, born 09/24/1971, for a lumbar spine MRI.\nReason: migraine.\nPlease send results to the clinic within 10 days.",
    "form": null,
    "truth": {
     "patient": true,
@@ -7497,7 +7497,7 @@
    "name": "Referral Pinewater Yates.txt",
    "dept": "Clinics",
    "owner": "vera.harker@marlowridge.example",
-   "text": "Referral from Millbrook Clinic to Pinewater Imaging\nSent: November 13, 2026\n\nWe are sending Seth Yates, born 05/09/1958, for a chest CT.\nReason: high blood pressure.\nPlease send results to the clinic within 10 days.",
+   "text": "Referral from Millbrook Clinic to Pinewater Imaging\nSent: August 30, 2026\n\nWe are sending Seth Yates, born 05/09/1958, for a chest CT.\nReason: high blood pressure.\nPlease send results to the clinic within 10 days.",
    "form": null,
    "truth": {
     "patient": true,
@@ -7674,7 +7674,7 @@
    "name": "Referral Pinewater Zeller.txt",
    "dept": "Clinics",
    "owner": "joel.finch@marlowridge.example",
-   "text": "Referral from Harbor Street Clinic to Pinewater Imaging\nSent: October 13, 2026\n\nWe are sending June Zeller, born 03/20/1984, for a stress test.\nReason: high blood pressure.\nPlease send results to the clinic within 7 days.",
+   "text": "Referral from Harbor Street Clinic to Pinewater Imaging\nSent: July 30, 2026\n\nWe are sending June Zeller, born 03/20/1984, for a stress test.\nReason: high blood pressure.\nPlease send results to the clinic within 7 days.",
    "form": null,
    "truth": {
     "patient": true,
@@ -7806,7 +7806,7 @@
    "name": "Referral Orchard Harker.txt",
    "dept": "Clinics",
    "owner": "omar.jarvis@marlowridge.example",
-   "text": "Referral from Eastgate Clinic to Orchard Bend Cardiology\nSent: July 15, 2026\n\nWe are sending Rory Harker, born 06/20/1990, for a chest CT.\nReason: type 2 diabetes.\nPlease send results to the clinic within 7 days.",
+   "text": "Referral from Eastgate Clinic to Orchard Bend Cardiology\nSent: May 1, 2026\n\nWe are sending Rory Harker, born 06/20/1990, for a chest CT.\nReason: type 2 diabetes.\nPlease send results to the clinic within 7 days.",
    "form": null,
    "truth": {
     "patient": true,
@@ -8143,7 +8143,7 @@
    "name": "Referral Pinewater Okafor.txt",
    "dept": "Clinics",
    "owner": "june.mercado@marlowridge.example",
-   "text": "Referral from Harbor Street Clinic to Pinewater Imaging\nSent: October 26, 2026\n\nWe are sending Hana Okafor, born 05/22/1999, for a knee MRI.\nReason: migraine.\nPlease send results to the clinic within 7 days.",
+   "text": "Referral from Harbor Street Clinic to Pinewater Imaging\nSent: August 12, 2026\n\nWe are sending Hana Okafor, born 05/22/1999, for a knee MRI.\nReason: migraine.\nPlease send results to the clinic within 7 days.",
    "form": null,
    "truth": {
     "patient": true,
@@ -8365,7 +8365,7 @@
    "name": "Referral Orchard Ekholm.txt",
    "dept": "Clinics",
    "owner": "uma.tully@marlowridge.example",
-   "text": "Referral from Harbor Street Clinic to Orchard Bend Cardiology\nSent: July 29, 2026\n\nWe are sending Beth Ekholm, born 04/27/1983, for a chest CT.\nReason: migraine.\nPlease send results to the clinic within 10 days.",
+   "text": "Referral from Harbor Street Clinic to Orchard Bend Cardiology\nSent: May 15, 2026\n\nWe are sending Beth Ekholm, born 04/27/1983, for a chest CT.\nReason: migraine.\nPlease send results to the clinic within 10 days.",
    "form": null,
    "truth": {
     "patient": true,
@@ -8647,7 +8647,7 @@
    "name": "Eastgate schedule 01.txt",
    "dept": "Front desk",
    "owner": "milo.dalton@marlowridge.example",
-   "text": "Eastgate Clinic, appointments for November 28, 2026\n\n8:30  Theo Osei  follow-up\n9:15  June Ingram  follow-up\n10:00  Nico Rasmus  medication check\n11:30  Amir Gupta  blood draw\n13:45  Theo Cho  new visit\n\nCall anyone who has not confirmed by noon.",
+   "text": "Eastgate Clinic, appointments for August 30, 2026\n\n8:30  Theo Osei  follow-up\n9:15  June Ingram  follow-up\n10:00  Nico Rasmus  medication check\n11:30  Amir Gupta  blood draw\n13:45  Theo Cho  new visit\n\nCall anyone who has not confirmed by noon.",
    "form": null,
    "truth": {
     "patient": true,
@@ -8874,7 +8874,7 @@
    "name": "Millbrook schedule 02.txt",
    "dept": "Front desk",
    "owner": "elio.eaves@marlowridge.example",
-   "text": "Millbrook Clinic, appointments for December 2, 2026\n\n8:30  June Whitlock  medication check\n9:15  Pia Harker  follow-up\n10:00  Hugo Finch  follow-up\n11:30  Gus Lindqvist  medication check\n13:45  Theo Prakash  medication check\n\nCall anyone who has not confirmed by noon.",
+   "text": "Millbrook Clinic, appointments for September 3, 2026\n\n8:30  June Whitlock  medication check\n9:15  Pia Harker  follow-up\n10:00  Hugo Finch  follow-up\n11:30  Gus Lindqvist  medication check\n13:45  Theo Prakash  medication check\n\nCall anyone who has not confirmed by noon.",
    "form": null,
    "truth": {
     "patient": true,
@@ -8921,7 +8921,7 @@
    "name": "Harbor Street schedule 03.txt",
    "dept": "Front desk",
    "owner": "omar.hale@marlowridge.example",
-   "text": "Harbor Street Clinic, appointments for November 15, 2026\n\n8:30  Noor Rasmus  medication check\n9:15  Ezra Joshi  new visit\n10:00  Esme Galloway  blood draw\n11:30  Gus Norwood  follow-up\n13:45  Otto Hale  follow-up\n\nCall anyone who has not confirmed by noon.",
+   "text": "Harbor Street Clinic, appointments for August 17, 2026\n\n8:30  Noor Rasmus  medication check\n9:15  Ezra Joshi  new visit\n10:00  Esme Galloway  blood draw\n11:30  Gus Norwood  follow-up\n13:45  Otto Hale  follow-up\n\nCall anyone who has not confirmed by noon.",
    "form": null,
    "truth": {
     "patient": true,
@@ -9058,7 +9058,7 @@
    "name": "Northfield schedule 04.txt",
    "dept": "Front desk",
    "owner": "noor.vance@marlowridge.example",
-   "text": "Northfield Clinic, appointments for December 6, 2026\n\n8:30  Pia Zeller  new visit\n9:15  Ines Abbas  medication check\n10:00  Elio Keane  blood draw\n11:30  Seth Sandoval  medication check\n13:45  Omar Eaves  follow-up\n\nCall anyone who has not confirmed by noon.",
+   "text": "Northfield Clinic, appointments for September 7, 2026\n\n8:30  Pia Zeller  new visit\n9:15  Ines Abbas  medication check\n10:00  Elio Keane  blood draw\n11:30  Seth Sandoval  medication check\n13:45  Omar Eaves  follow-up\n\nCall anyone who has not confirmed by noon.",
    "form": null,
    "truth": {
     "patient": true,
@@ -9145,7 +9145,7 @@
    "name": "Cedar Hill schedule 05.txt",
    "dept": "Front desk",
    "owner": "amir.harker@marlowridge.example",
-   "text": "Cedar Hill Clinic, appointments for November 13, 2026\n\n8:30  Tess Gupta  medication check\n9:15  Faye Ibarra  blood draw\n10:00  Lars Dalton  blood draw\n11:30  Rhea Vega  follow-up\n13:45  Uma Castell  medication check\n\nCall anyone who has not confirmed by noon.",
+   "text": "Cedar Hill Clinic, appointments for August 15, 2026\n\n8:30  Tess Gupta  medication check\n9:15  Faye Ibarra  blood draw\n10:00  Lars Dalton  blood draw\n11:30  Rhea Vega  follow-up\n13:45  Uma Castell  medication check\n\nCall anyone who has not confirmed by noon.",
    "form": null,
    "truth": {
     "patient": true,
@@ -9317,7 +9317,7 @@
    "name": "Eastgate schedule 06.txt",
    "dept": "Front desk",
    "owner": "sana.drummond@marlowridge.example",
-   "text": "Eastgate Clinic, appointments for December 1, 2026\n\n8:30  Joel Vance  new visit\n9:15  Lars Kaplan  blood draw\n10:00  June Barlow  blood draw\n11:30  Lena Abbas  follow-up\n13:45  Ezra Cho  medication check\n\nCall anyone who has not confirmed by noon.",
+   "text": "Eastgate Clinic, appointments for September 2, 2026\n\n8:30  Joel Vance  new visit\n9:15  Lars Kaplan  blood draw\n10:00  June Barlow  blood draw\n11:30  Lena Abbas  follow-up\n13:45  Ezra Cho  medication check\n\nCall anyone who has not confirmed by noon.",
    "form": null,
    "truth": {
     "patient": true,
@@ -9574,7 +9574,7 @@
    "name": "Millbrook schedule 07.txt",
    "dept": "Front desk",
    "owner": "omar.hale@marlowridge.example",
-   "text": "Millbrook Clinic, appointments for November 25, 2026\n\n8:30  Opal Kaplan  follow-up\n9:15  Bram Farrow  follow-up\n10:00  Kai Finch  medication check\n11:30  Opal Tully  new visit\n13:45  Nico Reyes  new visit\n\nCall anyone who has not confirmed by noon.",
+   "text": "Millbrook Clinic, appointments for August 27, 2026\n\n8:30  Opal Kaplan  follow-up\n9:15  Bram Farrow  follow-up\n10:00  Kai Finch  medication check\n11:30  Opal Tully  new visit\n13:45  Nico Reyes  new visit\n\nCall anyone who has not confirmed by noon.",
    "form": null,
    "truth": {
     "patient": true,
@@ -9716,7 +9716,7 @@
    "name": "Harbor Street schedule 08.txt",
    "dept": "Front desk",
    "owner": "edie.alder@marlowridge.example",
-   "text": "Harbor Street Clinic, appointments for November 26, 2026\n\n8:30  Sana Desai  follow-up\n9:15  Gia Dalton  new visit\n10:00  Milo Vega  follow-up\n11:30  Nico Ingram  medication check\n13:45  Gia Moss  follow-up\n\nCall anyone who has not confirmed by noon.",
+   "text": "Harbor Street Clinic, appointments for August 28, 2026\n\n8:30  Sana Desai  follow-up\n9:15  Gia Dalton  new visit\n10:00  Milo Vega  follow-up\n11:30  Nico Ingram  medication check\n13:45  Gia Moss  follow-up\n\nCall anyone who has not confirmed by noon.",
    "form": null,
    "truth": {
     "patient": true,
@@ -9893,7 +9893,7 @@
    "name": "Northfield schedule 09.txt",
    "dept": "Front desk",
    "owner": "nico.harker@marlowridge.example",
-   "text": "Northfield Clinic, appointments for December 15, 2026\n\n8:30  Lars Moss  new visit\n9:15  Lena Norwood  blood draw\n10:00  June Dalton  medication check\n11:30  Rhea Abbas  blood draw\n13:45  Otto Barlow  follow-up\n\nCall anyone who has not confirmed by noon.",
+   "text": "Northfield Clinic, appointments for September 16, 2026\n\n8:30  Lars Moss  new visit\n9:15  Lena Norwood  blood draw\n10:00  June Dalton  medication check\n11:30  Rhea Abbas  blood draw\n13:45  Otto Barlow  follow-up\n\nCall anyone who has not confirmed by noon.",
    "form": null,
    "truth": {
     "patient": true,
@@ -10110,7 +10110,7 @@
    "name": "Cedar Hill schedule 10.txt",
    "dept": "Front desk",
    "owner": "wade.joshi@marlowridge.example",
-   "text": "Cedar Hill Clinic, appointments for November 23, 2026\n\n8:30  Wade Hale  follow-up\n9:15  Luca Underhill  medication check\n10:00  Opal Eaves  medication check\n11:30  Quinn Vance  follow-up\n13:45  Dara Dalton  medication check\n\nCall anyone who has not confirmed by noon.",
+   "text": "Cedar Hill Clinic, appointments for August 25, 2026\n\n8:30  Wade Hale  follow-up\n9:15  Luca Underhill  medication check\n10:00  Opal Eaves  medication check\n11:30  Quinn Vance  follow-up\n13:45  Dara Dalton  medication check\n\nCall anyone who has not confirmed by noon.",
    "form": null,
    "truth": {
     "patient": true,
@@ -10257,7 +10257,7 @@
    "name": "Eastgate schedule 11.txt",
    "dept": "Front desk",
    "owner": "milo.dalton@marlowridge.example",
-   "text": "Eastgate Clinic, appointments for November 29, 2026\n\n8:30  Joel Hale  blood draw\n9:15  Cleo Osei  follow-up\n10:00  Gus Hale  follow-up\n11:30  Edie Bishop  medication check\n13:45  Sana Osei  follow-up\n\nCall anyone who has not confirmed by noon.",
+   "text": "Eastgate Clinic, appointments for August 31, 2026\n\n8:30  Joel Hale  blood draw\n9:15  Cleo Osei  follow-up\n10:00  Gus Hale  follow-up\n11:30  Edie Bishop  medication check\n13:45  Sana Osei  follow-up\n\nCall anyone who has not confirmed by noon.",
    "form": null,
    "truth": {
     "patient": true,
@@ -10394,7 +10394,7 @@
    "name": "Millbrook schedule 12.txt",
    "dept": "Front desk",
    "owner": "sana.drummond@marlowridge.example",
-   "text": "Millbrook Clinic, appointments for November 17, 2026\n\n8:30  Ezra Farrow  medication check\n9:15  Amir Castell  medication check\n10:00  Ines Whitlock  new visit\n11:30  Arlo Kaplan  medication check\n13:45  Jada Lindqvist  new visit\n\nCall anyone who has not confirmed by noon.",
+   "text": "Millbrook Clinic, appointments for August 19, 2026\n\n8:30  Ezra Farrow  medication check\n9:15  Amir Castell  medication check\n10:00  Ines Whitlock  new visit\n11:30  Arlo Kaplan  medication check\n13:45  Jada Lindqvist  new visit\n\nCall anyone who has not confirmed by noon.",
    "form": null,
    "truth": {
     "patient": true,
@@ -10596,7 +10596,7 @@
    "name": "Open claims batch 1.txt",
    "dept": "Billing",
    "owner": "faye.vance@marlowridge.example",
-   "text": "Claims still open, batch 1\nUpdated November 1, 2026\n\nFaye Pell, claim 35705, $417.00, waiting on insurer\nAnya Zeller, claim 41696, $148.00, patient says already paid\nWade Vega, claim 83945, $1735.00, waiting on insurer\nDara Castell, claim 73990, $740.00, denied, missing referral\n\nSend corrected claims to Fenwick Claims Service.",
+   "text": "Claims still open, batch 1\nUpdated August 3, 2026\n\nFaye Pell, claim 35705, $417.00, waiting on insurer\nAnya Zeller, claim 41696, $148.00, patient says already paid\nWade Vega, claim 83945, $1735.00, waiting on insurer\nDara Castell, claim 73990, $740.00, denied, missing referral\n\nSend corrected claims to Fenwick Claims Service.",
    "form": null,
    "truth": {
     "patient": true,
@@ -10953,7 +10953,7 @@
    "name": "Open claims batch 2.txt",
    "dept": "Billing",
    "owner": "tess.mercado@marlowridge.example",
-   "text": "Claims still open, batch 2\nUpdated December 14, 2026\n\nEsme Farrow, claim 87314, $686.00, waiting on insurer\nFaye Ekholm, claim 73971, $1288.00, waiting on insurer\nAnya Ashby, claim 78196, $636.00, waiting on insurer\nAnya Vega, claim 90293, $744.00, patient says already paid\n\nSend corrected claims to Fenwick Claims Service.",
+   "text": "Claims still open, batch 2\nUpdated September 15, 2026\n\nEsme Farrow, claim 87314, $686.00, waiting on insurer\nFaye Ekholm, claim 73971, $1288.00, waiting on insurer\nAnya Ashby, claim 78196, $636.00, waiting on insurer\nAnya Vega, claim 90293, $744.00, patient says already paid\n\nSend corrected claims to Fenwick Claims Service.",
    "form": null,
    "truth": {
     "patient": true,
@@ -11050,7 +11050,7 @@
    "name": "Open claims batch 3.txt",
    "dept": "Billing",
    "owner": "otto.bishop@marlowridge.example",
-   "text": "Claims still open, batch 3\nUpdated November 10, 2026\n\nPia Ekholm, claim 78270, $635.00, denied, missing referral\nBram Barlow, claim 95403, $695.00, patient says already paid\nKai Lowe, claim 22306, $155.00, denied, missing referral\nGus Whitlock, claim 27291, $1137.00, patient says already paid\n\nSend corrected claims to Fenwick Claims Service.",
+   "text": "Claims still open, batch 3\nUpdated August 12, 2026\n\nPia Ekholm, claim 78270, $635.00, denied, missing referral\nBram Barlow, claim 95403, $695.00, patient says already paid\nKai Lowe, claim 22306, $155.00, denied, missing referral\nGus Whitlock, claim 27291, $1137.00, patient says already paid\n\nSend corrected claims to Fenwick Claims Service.",
    "form": null,
    "truth": {
     "patient": true,
@@ -11257,7 +11257,7 @@
    "name": "Open claims batch 4.txt",
    "dept": "Billing",
    "owner": "elio.corliss@marlowridge.example",
-   "text": "Claims still open, batch 4\nUpdated December 15, 2026\n\nLars Pell, claim 90066, $1046.00, patient says already paid\nAnya Mercado, claim 77061, $458.00, denied, missing referral\nNoor Keane, claim 90920, $663.00, waiting on insurer\nMilo Osei, claim 84140, $605.00, denied, missing referral\n\nSend corrected claims to Fenwick Claims Service.",
+   "text": "Claims still open, batch 4\nUpdated September 16, 2026\n\nLars Pell, claim 90066, $1046.00, patient says already paid\nAnya Mercado, claim 77061, $458.00, denied, missing referral\nNoor Keane, claim 90920, $663.00, waiting on insurer\nMilo Osei, claim 84140, $605.00, denied, missing referral\n\nSend corrected claims to Fenwick Claims Service.",
    "form": null,
    "truth": {
     "patient": true,
@@ -11364,7 +11364,7 @@
    "name": "Open claims batch 5.txt",
    "dept": "Billing",
    "owner": "hana.yates@marlowridge.example",
-   "text": "Claims still open, batch 5\nUpdated November 13, 2026\n\nRhea Lindqvist, claim 82680, $1885.00, denied, missing referral\nEsme Wren, claim 94746, $733.00, denied, missing referral\nOpal Dalton, claim 39052, $570.00, denied, missing referral\nJoel Zeller, claim 72033, $990.00, waiting on insurer\n\nSend corrected claims to Fenwick Claims Service.",
+   "text": "Claims still open, batch 5\nUpdated August 15, 2026\n\nRhea Lindqvist, claim 82680, $1885.00, denied, missing referral\nEsme Wren, claim 94746, $733.00, denied, missing referral\nOpal Dalton, claim 39052, $570.00, denied, missing referral\nJoel Zeller, claim 72033, $990.00, waiting on insurer\n\nSend corrected claims to Fenwick Claims Service.",
    "form": null,
    "truth": {
     "patient": true,
@@ -11511,7 +11511,7 @@
    "name": "Open claims batch 6.txt",
    "dept": "Billing",
    "owner": "ada.joshi@marlowridge.example",
-   "text": "Claims still open, batch 6\nUpdated November 21, 2026\n\nJada Ashby, claim 79428, $168.00, waiting on insurer\nQuinn Ibarra, claim 96172, $1539.00, waiting on insurer\nJune Corliss, claim 41711, $1216.00, denied, missing referral\nJada Desai, claim 97244, $1782.00, denied, missing referral\n\nSend corrected claims to Fenwick Claims Service.",
+   "text": "Claims still open, batch 6\nUpdated August 23, 2026\n\nJada Ashby, claim 79428, $168.00, waiting on insurer\nQuinn Ibarra, claim 96172, $1539.00, waiting on insurer\nJune Corliss, claim 41711, $1216.00, denied, missing referral\nJada Desai, claim 97244, $1782.00, denied, missing referral\n\nSend corrected claims to Fenwick Claims Service.",
    "form": null,
    "truth": {
     "patient": true,
@@ -11643,7 +11643,7 @@
    "name": "Open claims batch 7.txt",
    "dept": "Billing",
    "owner": "esme.dalton@marlowridge.example",
-   "text": "Claims still open, batch 7\nUpdated November 26, 2026\n\nEdie Tully, claim 61524, $1074.00, denied, missing referral\nElio Harker, claim 40860, $1053.00, patient says already paid\nTess Abbas, claim 42944, $157.00, denied, missing referral\nPia Underhill, claim 23802, $1006.00, waiting on insurer\n\nSend corrected claims to Fenwick Claims Service.",
+   "text": "Claims still open, batch 7\nUpdated August 28, 2026\n\nEdie Tully, claim 61524, $1074.00, denied, missing referral\nElio Harker, claim 40860, $1053.00, patient says already paid\nTess Abbas, claim 42944, $157.00, denied, missing referral\nPia Underhill, claim 23802, $1006.00, waiting on insurer\n\nSend corrected claims to Fenwick Claims Service.",
    "form": null,
    "truth": {
     "patient": true,
@@ -11980,7 +11980,7 @@
    "name": "Open claims batch 8.txt",
    "dept": "Billing",
    "owner": "wade.stroud@marlowridge.example",
-   "text": "Claims still open, batch 8\nUpdated December 8, 2026\n\nRory Gupta, claim 20209, $1234.00, denied, missing referral\nElio Tully, claim 34173, $571.00, denied, missing referral\nElio Bishop, claim 82651, $584.00, denied, missing referral\nMara Farrow, claim 34064, $297.00, waiting on insurer\n\nSend corrected claims to Fenwick Claims Service.",
+   "text": "Claims still open, batch 8\nUpdated September 9, 2026\n\nRory Gupta, claim 20209, $1234.00, denied, missing referral\nElio Tully, claim 34173, $571.00, denied, missing referral\nElio Bishop, claim 82651, $584.00, denied, missing referral\nMara Farrow, claim 34064, $297.00, waiting on insurer\n\nSend corrected claims to Fenwick Claims Service.",
    "form": null,
    "truth": {
     "patient": true,
@@ -12152,7 +12152,7 @@
    "name": "Open claims batch 9.txt",
    "dept": "Billing",
    "owner": "rory.drummond@marlowridge.example",
-   "text": "Claims still open, batch 9\nUpdated December 6, 2026\n\nWade Corliss, claim 63633, $1314.00, denied, missing referral\nEsme Tully, claim 21111, $1639.00, patient says already paid\nRory Calder, claim 65422, $386.00, waiting on insurer\nEzra Stroud, claim 89416, $492.00, patient says already paid\n\nSend corrected claims to Fenwick Claims Service.",
+   "text": "Claims still open, batch 9\nUpdated September 7, 2026\n\nWade Corliss, claim 63633, $1314.00, denied, missing referral\nEsme Tully, claim 21111, $1639.00, patient says already paid\nRory Calder, claim 65422, $386.00, waiting on insurer\nEzra Stroud, claim 89416, $492.00, patient says already paid\n\nSend corrected claims to Fenwick Claims Service.",
    "form": null,
    "truth": {
     "patient": true,
@@ -17250,7 +17250,7 @@
    "name": "Harbor Street weekly huddle 1.txt",
    "dept": "Clinics",
    "owner": "lars.bishop@marlowridge.example",
-   "text": "Harbor Street weekly huddle, December 15, 2026\n\n1. New label printer arrives Thursday.\n2. Holiday cover: two gaps on Friday afternoon.\n3. Sana Cho missed the last two infusion visits. Someone please call the daughter.\n4. Parking lot repaving starts Monday.",
+   "text": "Harbor Street weekly huddle, September 16, 2026\n\n1. New label printer arrives Thursday.\n2. Holiday cover: two gaps on Friday afternoon.\n3. Sana Cho missed the last two infusion visits. Someone please call the daughter.\n4. Parking lot repaving starts Monday.",
    "form": null,
    "truth": {
     "patient": true,
@@ -17537,7 +17537,7 @@
    "name": "Northfield weekly huddle 2.txt",
    "dept": "Clinics",
    "owner": "gia.drummond@marlowridge.example",
-   "text": "Northfield weekly huddle, October 13, 2026\n\n1. New label printer arrives Thursday.\n2. Holiday cover: two gaps on Friday afternoon.\n3. Otto Ingram missed the last two dialysis visits. Someone please call the daughter.\n4. Parking lot repaving starts Monday.",
+   "text": "Northfield weekly huddle, July 15, 2026\n\n1. New label printer arrives Thursday.\n2. Holiday cover: two gaps on Friday afternoon.\n3. Otto Ingram missed the last two dialysis visits. Someone please call the daughter.\n4. Parking lot repaving starts Monday.",
    "form": null,
    "truth": {
     "patient": true,
@@ -17699,7 +17699,7 @@
    "name": "Millbrook weekly huddle 3.txt",
    "dept": "Clinics",
    "owner": "luca.ingram@marlowridge.example",
-   "text": "Millbrook weekly huddle, October 29, 2026\n\n1. New label printer arrives Thursday.\n2. Holiday cover: two gaps on Friday afternoon.\n3. Wade Nakata missed the last two infusion visits. Someone please call the daughter.\n4. Parking lot repaving starts Monday.",
+   "text": "Millbrook weekly huddle, July 31, 2026\n\n1. New label printer arrives Thursday.\n2. Holiday cover: two gaps on Friday afternoon.\n3. Wade Nakata missed the last two infusion visits. Someone please call the daughter.\n4. Parking lot repaving starts Monday.",
    "form": null,
    "truth": {
     "patient": true,
@@ -17861,7 +17861,7 @@
    "name": "Cedar Hill weekly huddle 4.txt",
    "dept": "Clinics",
    "owner": "ada.lindqvist@marlowridge.example",
-   "text": "Cedar Hill weekly huddle, December 9, 2026\n\n1. New label printer arrives Thursday.\n2. Holiday cover: two gaps on Friday afternoon.\n3. Nico Kaplan missed the last two infusion visits. Someone please call the daughter.\n4. Parking lot repaving starts Monday.",
+   "text": "Cedar Hill weekly huddle, September 10, 2026\n\n1. New label printer arrives Thursday.\n2. Holiday cover: two gaps on Friday afternoon.\n3. Nico Kaplan missed the last two infusion visits. Someone please call the daughter.\n4. Parking lot repaving starts Monday.",
    "form": null,
    "truth": {
     "patient": true,
@@ -20811,7 +20811,7 @@
    "name": "Payroll run 01.txt",
    "dept": "Finance",
    "owner": "nico.farrow@marlowridge.example",
-   "text": "Payroll run 1, paid October 18, 2026\n\nHugo Kaplan  Nursing  gross $1825.00  net $1527.00\nKai Farrow  Nursing  gross $3402.00  net $1322.00\nAda Bishop  Nursing  gross $4865.00  net $1348.00\nOmar Pell  Nursing  gross $2605.00  net $1317.00",
+   "text": "Payroll run 1, paid July 23, 2026\n\nHugo Kaplan  Nursing  gross $1825.00  net $1527.00\nKai Farrow  Nursing  gross $3402.00  net $1322.00\nAda Bishop  Nursing  gross $4865.00  net $1348.00\nOmar Pell  Nursing  gross $2605.00  net $1317.00",
    "form": null,
    "truth": {
     "patient": false,
@@ -21028,7 +21028,7 @@
    "name": "Payroll run 02.txt",
    "dept": "Finance",
    "owner": "nico.galloway@marlowridge.example",
-   "text": "Payroll run 2, paid November 14, 2026\n\nNadia Harker  Front desk  gross $2573.00  net $1276.00\nVera Lindqvist  Front desk  gross $2730.00  net $1575.00\nJada Harker  Front desk  gross $1972.00  net $1544.00\nVera Okafor  Front desk  gross $2856.00  net $1253.00",
+   "text": "Payroll run 2, paid August 19, 2026\n\nNadia Harker  Front desk  gross $2573.00  net $1276.00\nVera Lindqvist  Front desk  gross $2730.00  net $1575.00\nJada Harker  Front desk  gross $1972.00  net $1544.00\nVera Okafor  Front desk  gross $2856.00  net $1253.00",
    "form": null,
    "truth": {
     "patient": false,
@@ -21205,7 +21205,7 @@
    "name": "Payroll run 03.txt",
    "dept": "Finance",
    "owner": "finn.reyes@marlowridge.example",
-   "text": "Payroll run 3, paid December 7, 2026\n\nYara Lindqvist  Billing  gross $4221.00  net $1578.00\nKira Whitlock  Billing  gross $2803.00  net $1251.00\nAmir Nakata  Billing  gross $4992.00  net $1546.00\nSana Lindqvist  Billing  gross $3616.00  net $1354.00",
+   "text": "Payroll run 3, paid September 11, 2026\n\nYara Lindqvist  Billing  gross $4221.00  net $1578.00\nKira Whitlock  Billing  gross $2803.00  net $1251.00\nAmir Nakata  Billing  gross $4992.00  net $1546.00\nSana Lindqvist  Billing  gross $3616.00  net $1354.00",
    "form": null,
    "truth": {
     "patient": false,
@@ -21477,7 +21477,7 @@
    "name": "Payroll run 04.txt",
    "dept": "Finance",
    "owner": "pia.quill@marlowridge.example",
-   "text": "Payroll run 4, paid September 30, 2026\n\nEsme Okafor  Nursing  gross $3700.00  net $1470.00\nCleo Alder  Nursing  gross $3024.00  net $1257.00\nNoor Whitlock  Nursing  gross $3365.00  net $1388.00\nSeth Lindqvist  Nursing  gross $2315.00  net $1536.00",
+   "text": "Payroll run 4, paid July 5, 2026\n\nEsme Okafor  Nursing  gross $3700.00  net $1470.00\nCleo Alder  Nursing  gross $3024.00  net $1257.00\nNoor Whitlock  Nursing  gross $3365.00  net $1388.00\nSeth Lindqvist  Nursing  gross $2315.00  net $1536.00",
    "form": null,
    "truth": {
     "patient": false,
@@ -21659,7 +21659,7 @@
    "name": "Payroll run 05.txt",
    "dept": "Finance",
    "owner": "beth.osei@marlowridge.example",
-   "text": "Payroll run 5, paid November 2, 2026\n\nLena Ibarra  Front desk  gross $2500.00  net $1300.00\nRhea Jarvis  Front desk  gross $3070.00  net $1332.00\nNadia Ibarra  Front desk  gross $2230.00  net $1264.00\nQuinn Hale  Front desk  gross $4843.00  net $1489.00",
+   "text": "Payroll run 5, paid August 7, 2026\n\nLena Ibarra  Front desk  gross $2500.00  net $1300.00\nRhea Jarvis  Front desk  gross $3070.00  net $1332.00\nNadia Ibarra  Front desk  gross $2230.00  net $1264.00\nQuinn Hale  Front desk  gross $4843.00  net $1489.00",
    "form": null,
    "truth": {
     "patient": false,
@@ -21916,7 +21916,7 @@
    "name": "Payroll run 06.txt",
    "dept": "Finance",
    "owner": "esme.tran@marlowridge.example",
-   "text": "Payroll run 6, paid September 24, 2026\n\nEsme Desai  Front desk  gross $3360.00  net $1445.00\nNoor Vance  Front desk  gross $2939.00  net $1329.00\nDev Calder  Front desk  gross $3455.00  net $1473.00\nNoor Lindqvist  Front desk  gross $4137.00  net $1228.00",
+   "text": "Payroll run 6, paid June 29, 2026\n\nEsme Desai  Front desk  gross $3360.00  net $1445.00\nNoor Vance  Front desk  gross $2939.00  net $1329.00\nDev Calder  Front desk  gross $3455.00  net $1473.00\nNoor Lindqvist  Front desk  gross $4137.00  net $1228.00",
    "form": null,
    "truth": {
     "patient": false,
@@ -22103,7 +22103,7 @@
    "name": "Payroll run 07.txt",
    "dept": "Finance",
    "owner": "beth.osei@marlowridge.example",
-   "text": "Payroll run 7, paid November 19, 2026\n\nJada Prakash  Front desk  gross $2530.00  net $1689.00\nEdie Alder  Front desk  gross $4056.00  net $1363.00\nHugo Prakash  Front desk  gross $4660.00  net $1541.00\nHugo Underhill  Front desk  gross $3021.00  net $1309.00",
+   "text": "Payroll run 7, paid August 24, 2026\n\nJada Prakash  Front desk  gross $2530.00  net $1689.00\nEdie Alder  Front desk  gross $4056.00  net $1363.00\nHugo Prakash  Front desk  gross $4660.00  net $1541.00\nHugo Underhill  Front desk  gross $3021.00  net $1309.00",
    "form": null,
    "truth": {
     "patient": false,
@@ -22210,7 +22210,7 @@
    "name": "Payroll run 08.txt",
    "dept": "Finance",
    "owner": "nico.farrow@marlowridge.example",
-   "text": "Payroll run 8, paid December 2, 2026\n\nKira Whitlock  Billing  gross $4365.00  net $1546.00\nJoel Corliss  Billing  gross $4471.00  net $1576.00\nLuca Zeller  Billing  gross $5002.00  net $1627.00\nElio Corliss  Billing  gross $4851.00  net $1643.00",
+   "text": "Payroll run 8, paid September 6, 2026\n\nKira Whitlock  Billing  gross $4365.00  net $1546.00\nJoel Corliss  Billing  gross $4471.00  net $1576.00\nLuca Zeller  Billing  gross $5002.00  net $1627.00\nElio Corliss  Billing  gross $4851.00  net $1643.00",
    "form": null,
    "truth": {
     "patient": false,
@@ -24467,7 +24467,7 @@
    "name": "Hand washing policy.txt",
    "dept": "Compliance",
    "owner": "opal.drummond@marlowridge.example",
-   "text": "Hand washing policy\nMarlow Ridge Health\nLast reviewed January 20, 2026\n\nWash hands before and after every patient contact. Use soap when hands are visibly dirty.",
+   "text": "Hand washing policy\nMarlow Ridge Health\nLast reviewed January 15, 2026\n\nWash hands before and after every patient contact. Use soap when hands are visibly dirty.",
    "form": null,
    "truth": {
     "patient": false,
@@ -24634,7 +24634,7 @@
    "name": "Visitor policy.txt",
    "dept": "HR",
    "owner": "faye.bishop@marlowridge.example",
-   "text": "Visitor policy\nMarlow Ridge Health\nLast reviewed March 3, 2026\n\nTwo visitors at a time. Visitors under 12 need an adult with them at all times.",
+   "text": "Visitor policy\nMarlow Ridge Health\nLast reviewed February 26, 2026\n\nTwo visitors at a time. Visitors under 12 need an adult with them at all times.",
    "form": null,
    "truth": {
     "patient": false,
@@ -24781,7 +24781,7 @@
    "name": "Remote work policy.txt",
    "dept": "Clinics",
    "owner": "rhea.eaves@marlowridge.example",
-   "text": "Remote work policy\nMarlow Ridge Health\nLast reviewed July 6, 2026\n\nBilling and IT staff may work from home up to three days a week with their manager's approval.",
+   "text": "Remote work policy\nMarlow Ridge Health\nLast reviewed July 1, 2026\n\nBilling and IT staff may work from home up to three days a week with their manager's approval.",
    "form": null,
    "truth": {
     "patient": false,
@@ -25048,7 +25048,7 @@
    "name": "Password policy.txt",
    "dept": "Compliance",
    "owner": "vera.stroud@marlowridge.example",
-   "text": "Password policy\nMarlow Ridge Health\nLast reviewed November 21, 2025\n\nUse at least 14 characters. Never reuse a password from another site. Report lost phones the same day.",
+   "text": "Password policy\nMarlow Ridge Health\nLast reviewed November 16, 2025\n\nUse at least 14 characters. Never reuse a password from another site. Report lost phones the same day.",
    "form": null,
    "truth": {
     "patient": false,
@@ -25150,7 +25150,7 @@
    "name": "Late arrival policy.txt",
    "dept": "HR",
    "owner": "mara.reyes@marlowridge.example",
-   "text": "Late arrival policy\nMarlow Ridge Health\nLast reviewed January 19, 2026\n\nPatients who arrive more than 15 minutes late are offered the next open slot that day.",
+   "text": "Late arrival policy\nMarlow Ridge Health\nLast reviewed January 14, 2026\n\nPatients who arrive more than 15 minutes late are offered the next open slot that day.",
    "form": null,
    "truth": {
     "patient": false,
@@ -25272,7 +25272,7 @@
    "name": "Expense policy.txt",
    "dept": "Compliance",
    "owner": "joel.keane@marlowridge.example",
-   "text": "Expense policy\nMarlow Ridge Health\nLast reviewed August 10, 2026\n\nMeals while traveling are covered up to $60 a day. Keep receipts for anything over $25.",
+   "text": "Expense policy\nMarlow Ridge Health\nLast reviewed August 5, 2026\n\nMeals while traveling are covered up to $60 a day. Keep receipts for anything over $25.",
    "form": null,
    "truth": {
     "patient": false,
@@ -25414,7 +25414,7 @@
    "name": "Fire drill plan.txt",
    "dept": "Clinics",
    "owner": "gus.calder@marlowridge.example",
-   "text": "Fire drill plan\nMarlow Ridge Health\nLast reviewed July 25, 2026\n\nLeave by the nearest marked exit and meet at the far end of the parking lot. Do not use the elevator.",
+   "text": "Fire drill plan\nMarlow Ridge Health\nLast reviewed July 20, 2026\n\nLeave by the nearest marked exit and meet at the far end of the parking lot. Do not use the elevator.",
    "form": null,
    "truth": {
     "patient": false,
@@ -25611,7 +25611,7 @@
    "name": "Interpreter request steps.txt",
    "dept": "Compliance",
    "owner": "omar.mercado@marlowridge.example",
-   "text": "Interpreter request steps\nMarlow Ridge Health\nLast reviewed January 6, 2026\n\nCall the interpreter line at least one day ahead. Phone interpreters are available on the spot.",
+   "text": "Interpreter request steps\nMarlow Ridge Health\nLast reviewed January 1, 2026\n\nCall the interpreter line at least one day ahead. Phone interpreters are available on the spot.",
    "form": null,
    "truth": {
     "patient": false,
@@ -25833,7 +25833,7 @@
    "name": "Record request steps.txt",
    "dept": "HR",
    "owner": "luca.sandoval@marlowridge.example",
-   "text": "Record request steps\nMarlow Ridge Health\nLast reviewed January 19, 2026\n\nCheck a photo ID, log the request, and answer within 30 days. Ask Compliance about unusual requests.",
+   "text": "Record request steps\nMarlow Ridge Health\nLast reviewed January 14, 2026\n\nCheck a photo ID, log the request, and answer within 30 days. Ask Compliance about unusual requests.",
    "form": null,
    "truth": {
     "patient": false,
@@ -26140,7 +26140,7 @@
    "name": "Holiday schedule.txt",
    "dept": "Clinics",
    "owner": "rory.galloway@marlowridge.example",
-   "text": "Holiday schedule\nMarlow Ridge Health\nLast reviewed May 3, 2026\n\nAll clinics close on December 25 and January 1. Eastgate is open until noon on December 24.",
+   "text": "Holiday schedule\nMarlow Ridge Health\nLast reviewed April 28, 2026\n\nAll clinics close on December 25 and January 1. Eastgate is open until noon on December 24.",
    "form": null,
    "truth": {
     "patient": false,
@@ -29680,7 +29680,7 @@
    "name": "Staff meeting notes 1.txt",
    "dept": "Compliance",
    "owner": "noor.moss@marlowridge.example",
-   "text": "Staff meeting, November 25, 2026\n\nThe new scanner is working. Kira Sandoval will write a one-page guide.\nTraining on the new schedule tool is Tuesday at 2 PM.\nNext meeting in two weeks.",
+   "text": "Staff meeting, August 27, 2026\n\nThe new scanner is working. Kira Sandoval will write a one-page guide.\nTraining on the new schedule tool is Tuesday at 2 PM.\nNext meeting in two weeks.",
    "form": null,
    "truth": {
     "patient": false,
@@ -29847,7 +29847,7 @@
    "name": "Staff meeting notes 2.txt",
    "dept": "IT",
    "owner": "yara.alder@marlowridge.example",
-   "text": "Staff meeting, September 29, 2026\n\nThe new scanner is working. Milo Corliss will write a one-page guide.\nTraining on the new schedule tool is Thursday at 2 PM.\nNext meeting in two weeks.",
+   "text": "Staff meeting, July 1, 2026\n\nThe new scanner is working. Milo Corliss will write a one-page guide.\nTraining on the new schedule tool is Thursday at 2 PM.\nNext meeting in two weeks.",
    "form": null,
    "truth": {
     "patient": false,
@@ -30014,7 +30014,7 @@
    "name": "Staff meeting notes 3.txt",
    "dept": "Billing",
    "owner": "elio.desai@marlowridge.example",
-   "text": "Staff meeting, November 30, 2026\n\nThe new scanner is working. Ivo Whitlock will write a one-page guide.\nTraining on the new schedule tool is Tuesday at 2 PM.\nNext meeting in two weeks.",
+   "text": "Staff meeting, September 1, 2026\n\nThe new scanner is working. Ivo Whitlock will write a one-page guide.\nTraining on the new schedule tool is Tuesday at 2 PM.\nNext meeting in two weeks.",
    "form": null,
    "truth": {
     "patient": false,
@@ -30296,7 +30296,7 @@
    "name": "Staff meeting notes 4.txt",
    "dept": "Leadership",
    "owner": "cleo.finch@marlowridge.example",
-   "text": "Staff meeting, October 22, 2026\n\nThe new scanner is working. Finn Quill will write a one-page guide.\nTraining on the new schedule tool is Tuesday at 2 PM.\nNext meeting in two weeks.",
+   "text": "Staff meeting, July 24, 2026\n\nThe new scanner is working. Finn Quill will write a one-page guide.\nTraining on the new schedule tool is Tuesday at 2 PM.\nNext meeting in two weeks.",
    "form": null,
    "truth": {
     "patient": false,
@@ -30498,7 +30498,7 @@
    "name": "Staff meeting notes 5.txt",
    "dept": "Billing",
    "owner": "otto.bishop@marlowridge.example",
-   "text": "Staff meeting, December 3, 2026\n\nThe new scanner is working. Theo Nakata will write a one-page guide.\nTraining on the new schedule tool is Tuesday at 2 PM.\nNext meeting in two weeks.",
+   "text": "Staff meeting, September 4, 2026\n\nThe new scanner is working. Theo Nakata will write a one-page guide.\nTraining on the new schedule tool is Tuesday at 2 PM.\nNext meeting in two weeks.",
    "form": null,
    "truth": {
     "patient": false,
@@ -30555,7 +30555,7 @@
    "name": "Staff meeting notes 6.txt",
    "dept": "Leadership",
    "owner": "omar.kaplan@marlowridge.example",
-   "text": "Staff meeting, October 24, 2026\n\nThe new scanner is working. Nadia Yates will write a one-page guide.\nTraining on the new schedule tool is Tuesday at 2 PM.\nNext meeting in two weeks.",
+   "text": "Staff meeting, July 26, 2026\n\nThe new scanner is working. Nadia Yates will write a one-page guide.\nTraining on the new schedule tool is Tuesday at 2 PM.\nNext meeting in two weeks.",
    "form": null,
    "truth": {
     "patient": false,
@@ -30722,7 +30722,7 @@
    "name": "Staff meeting notes 7.txt",
    "dept": "Leadership",
    "owner": "hana.lowe@marlowridge.example",
-   "text": "Staff meeting, December 6, 2026\n\nThe new scanner is working. Dev Underhill will write a one-page guide.\nTraining on the new schedule tool is Tuesday at 2 PM.\nNext meeting in two weeks.",
+   "text": "Staff meeting, September 7, 2026\n\nThe new scanner is working. Dev Underhill will write a one-page guide.\nTraining on the new schedule tool is Tuesday at 2 PM.\nNext meeting in two weeks.",
    "form": null,
    "truth": {
     "patient": false,
@@ -30819,7 +30819,7 @@
    "name": "Staff meeting notes 8.txt",
    "dept": "Billing",
    "owner": "bram.okafor@marlowridge.example",
-   "text": "Staff meeting, November 6, 2026\n\nThe new scanner is working. Edie Whitlock will write a one-page guide.\nTraining on the new schedule tool is Thursday at 2 PM.\nNext meeting in two weeks.",
+   "text": "Staff meeting, August 8, 2026\n\nThe new scanner is working. Edie Whitlock will write a one-page guide.\nTraining on the new schedule tool is Thursday at 2 PM.\nNext meeting in two weeks.",
    "form": null,
    "truth": {
     "patient": false,

@@ -84,7 +84,9 @@ def build(seed: int = 41) -> dict:
         return f"MR-{r.randint(100000, 999999)}"
 
     def day(a: int = -160, b: int = -20) -> str:
-        return (DAY0 + timedelta(days=r.randint(a, b))).strftime("%B %-d, %Y")
+        """A date before the 90 days of history, so no file is opened before it was written."""
+        shift = min(0, -HISTORY - 5 - b)
+        return (DAY0 + timedelta(days=r.randint(a, b) + shift)).strftime("%B %-d, %Y")
 
     def add(name: str, dept: str, text: str | None, patient=False, pay=False, form=None, tricky="") -> None:
         files.append(

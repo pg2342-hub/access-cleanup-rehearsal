@@ -1,4 +1,4 @@
-Payroll run 1, paid October 18, 2026
+Payroll run 1, paid July 23, 2026
 
 Hugo Kaplan  Nursing  gross $1825.00  net $1527.00
 Kai Farrow  Nursing  gross $3402.00  net $1322.00
