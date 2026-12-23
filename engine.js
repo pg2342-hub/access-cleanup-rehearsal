@@ -61,15 +61,16 @@
   /* Opens in the 30 days after day 0 that a set of grants would refuse. */
   function blocked(f, grants, co) { return f.opens.filter(o => o[0] >= 0 && !allowed(grants, o, co)); }
 
-  /* Turned on for every file at once, against the rehearsed version. */
+  /* Turned on at once, against the rehearsed version. The two are compared on the files both change;
+     what turning it on would refuse on the files left with their owner is counted apart. */
   function compare(co, results) {
-    const cold = [], rehearsed = [];
+    const cold = [], rehearsed = [], onHeld = [];
     for (const r of results) {
-      for (const o of blocked(r.file, r.after, co)) cold.push([r.file.id, ...o]);
-      for (const o of blocked(r.file, r.plan, co)) rehearsed.push([r.file.id, ...o]);
+      for (const o of blocked(r.file, r.after, co)) (r.outcome === "ask" ? onHeld : cold).push([r.file.id, ...o]);
+      if (r.outcome !== "ask") for (const o of blocked(r.file, r.plan, co)) rehearsed.push([r.file.id, ...o]);
     }
-    return { cold, rehearsed, held: results.filter(r => r.outcome === "ask").length,
-      ready: results.filter(r => r.outcome === "ready").length, swap: results.filter(r => r.outcome === "swap").length };
+    const n = k => results.filter(r => r.outcome === k).length;
+    return { cold, rehearsed, onHeld, ready: n("ready"), swap: n("swap"), held: n("ask"), changed: n("ready") + n("swap") };
   }
 
   /* Attach labels: Claude's reading, or the answer key when checking the engine alone. */

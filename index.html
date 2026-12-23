@@ -18,6 +18,7 @@ select{width:100%;min-height:42px;padding:0 36px 0 14px;border:1px solid var(--r
 .tile+.tile{border-left:1px solid var(--rule)}
 .tile b{font:300 38px/1 var(--serif);font-variant-numeric:tabular-nums}
 .tile strong{font-size:15px;display:flex;align-items:center;gap:8px}.tile span{font-size:13px;line-height:1.35;color:var(--ink-2)}
+.tile:disabled{cursor:default;opacity:.55}
 .tile[aria-pressed=true]{background:var(--green-wash);color:var(--ink)}
 .tile:focus-visible{outline:2px solid var(--green);outline-offset:-3px}
 .dot{flex:none;width:11px;height:11px;border-radius:3px;border:1.5px solid var(--ink);display:inline-block}
@@ -86,14 +87,14 @@ td.on{font-weight:500}
 <div class="layout"><div class="content">
   <h2 id="after">What the next 30 days would look like</h2>
   <p class="point" id="after-text"></p>
-  <div class="chart"><svg id="chart" role="img"></svg><div class="key"><span><i></i>A coworker, or a known personal account, refused</span><span><i class="a"></i>Someone outside, not identified, refused</span></div></div>
+  <div class="chart"><svg id="chart" role="img"></svg><div class="key"><span><i></i>One refused open, on the day it would have happened. Files waiting on an owner are not in this chart.</span></div></div>
 
   <h2 id="drive">Run it on a real Google Drive</h2>
   <p class="point">These ten sample files sit in a real Google Drive account, open to anyone with the link. The ready ones can be closed for real. Open a file in a private window before and after to see the difference.</p>
   <div class="live" id="live"></div>
 
   <h2 id="lookback">How far back to look</h2>
-  <p class="point">Some people open a file once a month, or once a quarter. A short look back misses them, calls the file ready, and they find out when the link stops working.</p>
+  <p class="point">Some people open a file once a month, or once a quarter. A short look back misses them, calls the file ready, and they find out when the link stops working. I gave the made-up staff weekly, monthly and quarterly habits, so the size of this effect is my choice; check it against your own logs.</p>
   <div class="scroll"><table id="lbt"></table></div>
 
   <h2 id="reading">How each file was sorted</h2>
@@ -128,12 +129,12 @@ function nextStep(r) {
   return "Leave it as it is and send the owner this question. The log cannot settle it, so a person has to.";
 }
 function question(r) {
-  const o = co.people[r.file.owner].name.split(" ")[0], out = r.losers.filter(l => !co.people[l.who]), a = out[0];
-  const times = `${plural(a.opens, "time")} in the last ${st.days} days, most recently ${ago(a.last)}`;
-  const who = a.who === "anonymous" ? `someone outside the company has opened it through the public link ${times}` : `${a.who} has opened it ${times}`;
+  const o = co.people[r.file.owner].name.split(" ")[0], out = r.losers.filter(l => !co.people[l.who]), staff = r.losers.filter(l => co.people[l.who]);
+  const and = a => a.length < 2 ? a.join("") : a.slice(0, -1).join(", ") + " and " + a[a.length - 1];
+  const who = and(out.map(a => `${a.who === "anonymous" ? "someone outside the company, who came in through the public link," : a.who} opened it ${plural(a.opens, "time")} in the last ${st.days} days (most recently ${ago(a.last)})`));
   const kind = r.file.labels.patient ? "patient data" : r.file.labels.pay ? "pay or tax data" : "";
-  const holds = kind ? `your file "${r.file.name}" has ${kind} in it, and` : `your file "${r.file.name}" can be edited by anyone with the link, and`;
-  return `Hi ${o}, ${holds} ${who}. Do you know who that is and whether they still need it? If they do, tell us their work email and we will add them by name. If not, we will close it.`;
+  const holds = kind ? `your file "${r.file.name}" has ${kind} in it` : `your file "${r.file.name}" can be edited by anyone with the link`;
+  return `Hi ${o}, ${holds}, and ${who}. Do you know who that is and whether they still need it? If they do, send us a work email and we will add them by name. If not, we will remove that access.${staff.length ? ` Either way, we will add ${and(staff.map(l => person(l.who)))} by name first, since they use it too.` : ""}`;
 }
 function mark(text, q) {
   const i = q ? text.toLowerCase().indexOf(q.toLowerCase()) : -1;
@@ -145,8 +146,8 @@ function draw() {
   const shown = () => res.filter(r => !st.show || r.outcome === st.show);
   if (!shown().length) st.show = "";
   if (!shown().some(r => r.file.id === st.file)) st.file = (shown().find(r => r.outcome === "swap") || shown()[0]).file.id;
-  $("#days").innerHTML = [30, 60, 90].map(d => `<button type="button" role="radio" aria-checked="${d === st.days}" data-d="${d}">${d} days</button>`).join("");
-  $("#tiles").innerHTML = ["ready", "swap", "ask"].map(k => `<button class="tile" data-k="${k}" aria-pressed="${st.show === k}"><b>${res.filter(r => r.outcome === k).length}</b><span><strong><i class="dot ${k}"></i>${NAMES[k]}</strong><span>${HINT[k]}</span></span></button>`).join("");
+  $("#days").innerHTML = [30, 60, 90].map(d => `<button type="button" role="radio" aria-checked="${d === st.days}" tabindex="${d === st.days ? 0 : -1}" data-d="${d}">${d} days</button>`).join("");
+  $("#tiles").innerHTML = ["ready", "swap", "ask"].map(k => `<button class="tile" data-k="${k}" ${res.some(r => r.outcome === k) ? "" : "disabled"} aria-pressed="${st.show === k}"><b>${res.filter(r => r.outcome === k).length}</b><span><strong><i class="dot ${k}"></i>${NAMES[k]}</strong><span>${HINT[k]}</span></span></button>`).join("");
   $("#list").innerHTML = shown().map(r => `<li><button class="row" data-f="${r.file.id}" aria-current="${r.file.id === st.file}"><i class="dot ${r.outcome}"></i><b>${esc(r.file.name)}</b><span class="s">${r.outcome === "ask" ? "Used by someone outside the company" : r.losers.length ? plural(r.losers.length, "coworker") + " would lose access" : "Nobody would lose access"}</span></button></li>`).join("");
   view(); chart(); lookback(); drawLive();
 }
@@ -169,7 +170,7 @@ function view() {
     <p class="why">${sens ? `Claude's reading: ${esc(lab.why)}${f.text === null ? ` It points to <mark>${esc(lab.quote)}</mark>.` : ""}` : "Claude found no patient or pay data here."}</p>`;
 }
 function chart() {
-  const c = Engine.compare(co, res), rows = [["Turned on for every file at once", c.cold], ["Rehearsed first", c.rehearsed]];
+  const c = Engine.compare(co, res), rows = [["Turned on at once", c.cold], ["Rehearsed first", c.rehearsed]];
   const narrow = $("#chart").clientWidth < 560, L = narrow ? 6 : 210, W = narrow ? 380 : 780, step = (W - L - 6) / 30, s = Math.min(step - 2, 15);
   let y = 0, out = "";
   rows.forEach(([name, o], i) => {
@@ -186,14 +187,14 @@ function chart() {
   });
   for (const d of [1, 10, 20, 30]) out += `<text x="${(L + (d - 1) * step + s / 2).toFixed(1)}" y="${y + 20}" text-anchor="${d === 1 ? "start" : d === 30 ? "end" : "middle"}">day ${d}</text>`;
   const svg = $("#chart"); svg.setAttribute("viewBox", `0 0 ${W} ${y + 28}`); svg.innerHTML = out;
-  svg.setAttribute("aria-label", `Opens refused in the 30 days after the rule: ${c.cold.length} if turned on at once, ${c.rehearsed.length} if rehearsed.`);
+  svg.setAttribute("aria-label", `Opens refused in the 30 days after the rule: ${c.cold.length} if turned on at once, ${c.rehearsed.length} if rehearsed, on the ${c.changed} files both change.`);
   const ppl = o => new Set(o.map(x => x[2]).filter(w => w !== "anonymous")).size;
   const what = st.rule === "public-view-only" ? "opens and edits" : "opens";
-  $("#after-text").innerHTML = `The tool never sees these 30 days. Turned on for all ${res.length} files at once, this rule refuses <b>${c.cold.length}</b> ${what} from ${plural(ppl(c.cold), "known person", "known people")}${c.cold.some(x => x[2] === "anonymous") ? " and some it cannot name" : ""}. Rehearsed first, with approvals given the same day, it refuses <b>${c.rehearsed.length}</b>.${c.held ? ` The price: ${plural(c.held, "file")} ${c.held === 1 ? "stays" : "stay"} open until the owner answers.` : ""}`;
+  $("#after-text").innerHTML = `The tool never sees these 30 days. Across the ${c.changed} files it can settle, turning the rule on at once refuses <b>${c.cold.length}</b> ${what} from ${plural(ppl(c.cold), "person", "people")}. Rehearsed first, with approvals given the same day, it refuses <b>${c.rehearsed.length}</b>.${c.held ? ` The other ${plural(c.held, "file")} ${c.held === 1 ? "is" : "are"} left open until the owner answers. Turned on at once, the rule would refuse ${c.onHeld.length} more there, some of them from people who should not have the file at all.` : ""}`;
 }
 function lookback() {
   const cells = [30, 60, 90].map(d => { const r = Engine.rehearse(co, st.rule, d); return [d, Engine.compare(co, r)]; });
-  $("#lbt").innerHTML = `<thead><tr><th>Look back</th><th class="num">Ready</th><th class="num">Give access first</th><th class="num">Ask the owner</th><th class="num">Refused in the next 30 days</th></tr></thead><tbody>${cells.map(([d, c]) => `<tr>${[`${d} days`, c.ready, c.swap, c.held, c.rehearsed.length].map((v, i) => `<td class="${i ? "num" : ""} ${d === st.days ? "on" : ""}">${v}</td>`).join("")}</tr>`).join("")}</tbody>`;
+  $("#lbt").innerHTML = `<thead><tr><th>Look back</th><th class="num">Ready</th><th class="num">Access first</th><th class="num">Ask</th><th class="num">Refused later</th></tr></thead><tbody>${cells.map(([d, c]) => `<tr>${[`${d} days`, c.ready, c.swap, c.held, c.rehearsed.length].map((v, i) => `<td class="${i ? "num" : ""} ${d === st.days ? "on" : ""}">${v}</td>`).join("")}</tr>`).join("")}</tbody>`;
 }
 
 /* ---- the real Drive. It always uses the public link rule with a 90 day look back. */
@@ -202,16 +203,20 @@ async function call(body) {
   try {
     const r = await fetch(live.url, body ? { method: "POST", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(body) } : undefined);
     const j = await r.json(); if (!j.ok) throw new Error(j.error); live.state = j;
-  } catch (e) { live.error = "Google Drive did not answer. Please try again in a minute."; }
-  live.busy = false; drawLive();
+    if (j.failed && j.failed.length) live.error = `Drive refused ${plural(j.failed.length, "file")}. The list shows what each one is now.`;
+  } catch (e) {
+    live.error = /few seconds/.test(e.message) ? e.message : "Something went wrong talking to Google Drive. The list shows the last known state.";
+    if (body) try { const j = await (await fetch(live.url)).json(); if (j.ok) live.state = j; } catch (_) { /* keep the last known state */ }
+  }
+  live.busy = false; drawLive(); if (body) { const b = $("#undo:enabled") || $("#apply:enabled"); if (b) b.focus(); }
 }
 function drawLive() {
   const by = new Map(Engine.rehearse(co, "public-patient", 90).map(r => [r.file.id, r])), rows = co.live.map(id => by.get(id)).filter(Boolean);
   const S = live.state && new Map(live.state.files.map(f => [f.id, f])), ready = rows.filter(r => r.outcome === "ready").map(r => r.file.id);
-  const open = S ? ready.filter(id => S.get(id) && S.get(id).public) : [], shut = S ? live.state.files.filter(f => !f.public).length : 0;
+  const open = S ? ready.filter(id => S.get(id) && S.get(id).public) : [], shut = S ? live.state.files.filter(f => f.public === false).length : 0;
   const status = !live.url ? "The Drive account is not connected yet." : live.error || (live.busy ? "Talking to Google Drive..." : S ? `${shut} of ${live.state.files.length} files closed right now` : "");
   $("#live").innerHTML = `<div class="lhead"><p aria-live="polite">${status}</p><span><button class="btn go" id="apply" ${live.busy || !open.length ? "disabled" : ""}>Close the ${ready.length} ready files</button> <button class="btn" id="undo" ${live.busy || !shut ? "disabled" : ""}>Undo</button></span></div>` +
-    rows.map(r => { const f = S && S.get(r.file.id); return `<div class="lrow"><div><b>${esc(r.file.name)}</b><small><i class="dot ${r.outcome}"></i>${NAMES[r.outcome]}</small></div>${f ? `<span class="st ${f.public ? "" : "shut"}">${f.public ? "PUBLIC LINK" : "PRIVATE"}</span><a href="${esc(f.url)}" target="_blank" rel="noopener">Open in Drive</a>` : `<span></span><span></span>`}</div>`; }).join("") +
+    rows.map(r => { const f = S && S.get(r.file.id); return `<div class="lrow"><div><b>${esc(r.file.name)}</b><small><i class="dot ${r.outcome}"></i>${NAMES[r.outcome]}</small></div>${f ? `<span class="st ${f.public === false ? "shut" : ""}">${f.public === null ? "UNKNOWN" : f.public ? "PUBLIC LINK" : "PRIVATE"}</span><a href="${esc(f.url)}" target="_blank" rel="noopener">Open in Drive</a>` : `<span></span><span></span>`}</div>`; }).join("") +
     `<p class="lfoot">The status is read back from Google Drive after each change. Everyone who visits shares the same ten files, and changes left in place are undone after 15 minutes, the next time someone loads this page.</p>`;
 }
 
@@ -237,6 +242,6 @@ Promise.all(["data.json", "live.json"].map(p => fetch(p).then(r => r.json()))).t
   const q = d.reading, all = q.runs.every(n => n === q.files);
   $("#reading-text").innerHTML = `Claude read all ${q.files} files and answered two questions: is there patient data, and is there pay or tax data? A yes counts only if the words it quotes are really in the file. ${all ? `In three separate runs it matched the answer key on all ${q.files} files each time` : `In three separate runs it matched the answer key on ${q.runs.join(", ")} of ${q.files} files`}, including ${q.tricky} made to mislead, such as a filled-in "blank" template and meeting notes that name one patient. The files are made up and short, so expect real ones to be harder.`;
   draw(); if (live.url) call();
-});
+}).catch(() => { $("#list").innerHTML = '<li class="empty">The files did not load. Please refresh the page.</li>'; });
 </script><!-- demo-chrome --><footer class="demo-foot"><span>A working build by <a href="https://pranavgudise.dev/">Pranav Gudise</a>. Synthetic or public data only.</span><a href="https://github.com/pg2342-hub/access-cleanup-rehearsal">github.com/pg2342-hub/access-cleanup-rehearsal</a></footer><!-- /demo-chrome -->
 </body></html>
