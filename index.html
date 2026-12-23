@@ -1,0 +1,242 @@
+<!doctype html><html lang="en"><head>
+<!-- demo-chrome --><meta name="theme-color" content="#ffffff"><link rel="icon" href="https://pranavgudise.dev/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="https://pranavgudise.dev/kit/demo.css"><!-- /demo-chrome -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Access cleanup rehearsal</title>
+<meta name="description" content="Rehearse a file-sharing cleanup rule before turning it on: see who would lose access, apply it to a real Google Drive, and undo it.">
+<style>
+.head h1{margin:36px 0 12px}.head .lead{max-width:44em}
+.desk{margin:26px 0 0;border:1px solid var(--rule);border-radius:16px;background:var(--card);overflow:hidden}
+.bar{display:flex;flex-wrap:wrap;gap:14px 24px;align-items:end;justify-content:space-between;padding:16px 20px;border-bottom:1px solid var(--rule)}
+.bar label,.lab{display:block;font-size:13px;color:var(--ink-2);margin:0 0 6px}
+.pick{flex:1 1 340px;min-width:0}
+select{width:100%;min-height:42px;padding:0 36px 0 14px;border:1px solid var(--rule);border-radius:10px;font:500 15px/1.2 var(--sans);color:var(--ink);background:var(--paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' fill='none' stroke='%231b1a17' stroke-width='1.5'%3E%3Cpath d='M1 1.5l5 5 5-5'/%3E%3C/svg%3E") no-repeat right 14px center;appearance:none;text-overflow:ellipsis}
+.seg{display:flex;width:fit-content;gap:2px;padding:3px;border:1px solid var(--rule);border-radius:999px;background:var(--paper)}
+.seg button{min-height:34px;padding:0 14px;border:0;border-radius:999px;background:transparent;color:var(--ink-2);font:500 14px/1 var(--sans);cursor:pointer}
+.seg button[aria-checked=true]{background:var(--ink);color:var(--paper)}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);border-bottom:1px solid var(--rule)}
+.tile{all:unset;color:var(--ink);box-sizing:border-box;cursor:pointer;padding:14px 20px;display:grid;grid-template-columns:auto 1fr;gap:0 14px;align-items:center}
+.tile+.tile{border-left:1px solid var(--rule)}
+.tile b{font:300 38px/1 var(--serif);font-variant-numeric:tabular-nums}
+.tile strong{font-size:15px;display:flex;align-items:center;gap:8px}.tile span{font-size:13px;line-height:1.35;color:var(--ink-2)}
+.tile[aria-pressed=true]{background:var(--green-wash);color:var(--ink)}
+.tile:focus-visible{outline:2px solid var(--green);outline-offset:-3px}
+.dot{flex:none;width:11px;height:11px;border-radius:3px;border:1.5px solid var(--ink);display:inline-block}
+.dot.ready{background:var(--green);border-color:var(--green)}
+.dot.swap{border-color:var(--green);background:repeating-linear-gradient(135deg,var(--green) 0 2px,var(--paper) 2px 4px)}
+.dot.ask{background:var(--paper)}
+.panes{display:grid;grid-template-columns:minmax(0,320px) minmax(0,1fr);height:520px}
+.list{overflow-y:auto;border-right:1px solid var(--rule);margin:0;padding:0;list-style:none}
+.list li{margin:0}
+.row{all:unset;box-sizing:border-box;cursor:pointer;width:100%;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 10px;padding:10px 18px;border-bottom:1px solid var(--rule-soft)}
+.row .dot{margin-top:6px}.row b{font-size:14px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.row span.s{grid-column:2;font-size:13px;color:var(--ink-2)}
+.row[aria-current=true]{background:var(--paper);box-shadow:inset 0 0 0 1.5px var(--ink)}
+.row:focus-visible{outline:2px solid var(--green);outline-offset:-3px}
+.view{overflow-y:auto;background:var(--paper);padding:20px 24px}
+.view h3{margin:0;font:300 24px/1.2 var(--serif);overflow-wrap:anywhere}.view h4{margin:18px 0 6px;font-size:14px}
+.view .meta{font-size:14px;color:var(--ink-2);margin:4px 0 0}
+.next{margin:14px 0 0;padding:12px 14px;border-radius:10px;background:var(--green-wash);font-size:15px}
+.next.ask{background:var(--card);border:1px solid var(--ink)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:0 24px}
+.acc{list-style:none;margin:0;padding:0;font-size:14px}.acc li{padding:5px 0;margin:0;border-bottom:1px solid var(--rule-soft);display:flex;justify-content:space-between;gap:10px;overflow-wrap:anywhere}
+.acc em{font-style:normal;color:var(--ink-2);white-space:nowrap}.acc .gone{text-decoration:line-through;color:var(--ink-2)}.acc .new{color:var(--green);font-weight:500}
+.doc{border:1px solid var(--rule);border-radius:10px;padding:12px 14px;font:400 13px/1.55 var(--mono);white-space:pre-wrap;overflow-wrap:anywhere;background:var(--card);margin:0}
+.doc mark,.why mark{background:var(--green-wash);color:var(--ink);box-shadow:0 0 0 2px var(--green-wash)}
+.formpic{display:block;width:100%;max-height:300px;object-fit:cover;object-position:top;border:1px solid var(--rule);border-radius:10px}
+.why{font-size:14px;color:var(--ink-2);margin:8px 0 0}
+.msg{font:400 14px/1.5 var(--sans)}
+.btn{display:inline-flex;align-items:center;min-height:40px;padding:0 18px;border-radius:999px;border:1px solid var(--rule);background:transparent;color:var(--ink);font:500 14px/1 var(--sans);cursor:pointer}
+.btn:hover{border-color:var(--ink)}.btn.go{background:var(--green);border-color:var(--green);color:#fff}.btn.go:hover{background:var(--green-deep)}.btn:disabled{opacity:.45;cursor:default}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:56px;align-items:start;margin-top:8px}
+.side{position:sticky;top:24px;margin-top:64px;display:grid;gap:22px;font-size:14px;color:var(--ink-2)}
+.side h3{margin:0 0 6px;font:500 13px/1.3 var(--sans);color:var(--ink)}.side p{margin:0}
+.side nav a{display:block;padding:5px 0;color:var(--ink-2);text-decoration:none;border-bottom:1px solid var(--rule-soft)}.side nav a:hover{color:var(--ink)}
+.side pre{font-size:12px;margin:6px 0 0}
+.chart{border:1px solid var(--rule);border-radius:16px;background:var(--card);padding:18px 20px 10px}
+.chart svg{display:block;width:100%;height:auto}.chart text{font-family:var(--sans);fill:var(--ink-2);font-size:13px}.chart .big{font-family:var(--serif);font-size:34px;font-weight:300;fill:var(--ink)}.chart .nm{fill:var(--ink);font-weight:500;font-size:14px}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:13px;color:var(--ink-2);padding:8px 0}.key span{display:inline-flex;gap:7px;align-items:center}.key i{width:11px;height:11px;border-radius:2px;background:var(--ink)}.key i.a{background:var(--paper);border:1.5px solid var(--ink)}
+.point{font-size:17px;max-width:42em}
+.live{border:1px solid var(--rule);border-radius:16px;background:var(--card);overflow:hidden}
+.lhead{display:flex;flex-wrap:wrap;gap:10px 16px;justify-content:space-between;align-items:center;padding:14px 18px;border-bottom:1px solid var(--rule)}.lhead p{margin:0;font-size:15px}
+.lrow{display:grid;grid-template-columns:minmax(0,1fr) 11em 9.5em;gap:12px;align-items:center;padding:10px 18px;border-bottom:1px solid var(--rule-soft);font-size:14px}
+.lrow b{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;display:block}.lrow small{font-size:13px;display:flex;gap:7px;align-items:center;color:var(--ink-2)}
+.st{font:500 12px/1 var(--mono);padding:7px 10px;border-radius:999px;border:1px solid var(--ink);width:fit-content;white-space:nowrap}.st.shut{background:var(--green-wash);color:var(--green);border-color:var(--green-wash)}
+.lfoot{padding:12px 18px;font-size:14px;color:var(--ink-2)}
+.empty{padding:20px;color:var(--ink-2)}
+td.on{font-weight:500}
+@media (max-width:1000px){.layout{grid-template-columns:minmax(0,1fr);gap:0}.side{position:static;margin-top:48px}}
+@media (max-width:760px){.panes{grid-template-columns:minmax(0,1fr);height:auto}.list{border-right:0;border-bottom:1px solid var(--rule);max-height:230px}.view{padding:18px}.tile{padding:12px;grid-template-columns:1fr;gap:4px;align-content:start}.tile span span{display:none}.tile strong{font-size:13px;gap:6px}.two{grid-template-columns:1fr}.lrow{grid-template-columns:minmax(0,1fr) auto}.lrow a{grid-column:1/-1}.chart{padding:14px 12px 6px}}
+</style></head><body>
+<!-- demo-chrome --><header class="demo-top"><a class="demo-brand" href="https://pranavgudise.dev/"><svg class="demo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><g class="n"><path class="f" d="M15.5 8.5 L 13.4 13.4 L 8.5 15.5 L 10.6 10.6 Z"/></g><circle class="p" cx="12" cy="12" r=".7"/></svg><span>Pranav Gudise</span></a><a class="pill" href="https://github.com/pg2342-hub/access-cleanup-rehearsal">Code on GitHub</a></header><!-- /demo-chrome -->
+<main>
+<div class="head">
+<h1>Access cleanup rehearsal</h1>
+<p class="lead">Pick a rule that removes risky file sharing and see, file by file, who would lose access if it ran today. Then run it on real Google Drive files and undo it.</p>
+</div>
+
+<section class="desk" id="tool" aria-label="Rehearse a rule">
+  <div class="bar">
+    <div class="pick"><label for="rule">Cleanup rule</label><select id="rule"></select></div>
+    <div><span class="lab" id="lb">Check who opened each file in the last</span><div class="seg" role="radiogroup" aria-labelledby="lb" id="days"></div></div>
+  </div>
+  <div class="tiles" id="tiles"></div>
+  <div class="panes"><ul class="list" id="list" aria-label="Files the rule would change"></ul><div class="view" id="view" aria-live="polite"></div></div>
+</section>
+
+<div class="layout"><div class="content">
+  <h2 id="after">What the next 30 days would look like</h2>
+  <p class="point" id="after-text"></p>
+  <div class="chart"><svg id="chart" role="img"></svg><div class="key"><span><i></i>A coworker, or a known personal account, refused</span><span><i class="a"></i>Someone outside, not identified, refused</span></div></div>
+
+  <h2 id="drive">Run it on a real Google Drive</h2>
+  <p class="point">These ten sample files sit in a real Google Drive account, open to anyone with the link. The ready ones can be closed for real. Open a file in a private window before and after to see the difference.</p>
+  <div class="live" id="live"></div>
+
+  <h2 id="lookback">How far back to look</h2>
+  <p class="point">Some people open a file once a month, or once a quarter. A short look back misses them, calls the file ready, and they find out when the link stops working.</p>
+  <div class="scroll"><table id="lbt"></table></div>
+
+  <h2 id="reading">How each file was sorted</h2>
+  <p class="point" id="reading-text"></p>
+</div>
+<aside class="side" aria-label="About this build">
+  <nav aria-label="On this page"><a href="#tool">Rehearse a rule</a><a href="#after">The next 30 days</a><a href="#drive">Real Google Drive</a><a href="#lookback">How far back to look</a><a href="#reading">How files were sorted</a></nav>
+  <div><h3>Data</h3><p>The company, its 400 people, its files, the sharing and every open are made up. The blank forms are real: W-4 and W-9 from the IRS, CMS-40B and CMS-10106 from Medicare, filled in with made-up people and numbers that are never issued.</p></div>
+  <div><h3>Run it yourself</h3><p>Node 20 or later, nothing to install.</p><pre>node --test tests/*.test.js
+node scripts/build_page.js</pre></div>
+  <div><a class="pill" href="https://github.com/pg2342-hub/access-cleanup-rehearsal">Code on GitHub</a></div>
+</aside></div>
+</main>
+<script src="engine.js"></script>
+<script>
+const $ = s => document.querySelector(s);
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const NAMES = { ready: "Ready", swap: "Give access first", ask: "Ask the owner" };
+const HINT = { ready: "Nobody who used it loses access", swap: "Coworkers rely on it, so add them by name", ask: "Someone outside uses it, so a person decides" };
+const plural = (n, one, many) => `${n} ${n === 1 ? one : many || one + "s"}`;
+let co, res = [], st = { rule: "public-patient", days: 90, show: "", file: "" }, live = { url: "", state: null, busy: false, error: "" };
+
+const person = who => co.people[who] ? co.people[who].name : who === "anonymous" ? "Someone outside, not identified" : who;
+const ago = d => d === -1 ? "yesterday" : `${-d} days ago`;
+const grantName = g => g.to === "anyone" ? "Anyone with the link" : g.to === "domain" ? "Everyone at the company" : g.to === "group" ? `${g.id} team` : person(g.id);
+const role = r => ({ viewer: "can view", editor: "can edit", owner: "owner" }[r]);
+
+function nextStep(r) {
+  const n = r.losers.length;
+  if (r.outcome === "ready") return `Tell the owner, then make the change. Nobody who opened this file in the last ${st.days} days would lose access.`;
+  if (r.outcome === "swap") return `Someone approves giving ${n === 1 ? "this coworker" : `these ${n} coworkers`} access by name. Then the change goes ahead and they keep working.`;
+  return "Leave it as it is and send the owner this question. The log cannot settle it, so a person has to.";
+}
+function question(r) {
+  const o = co.people[r.file.owner].name.split(" ")[0], out = r.losers.filter(l => !co.people[l.who]), a = out[0];
+  const times = `${plural(a.opens, "time")} in the last ${st.days} days, most recently ${ago(a.last)}`;
+  const who = a.who === "anonymous" ? `someone outside the company has opened it through the public link ${times}` : `${a.who} has opened it ${times}`;
+  const kind = r.file.labels.patient ? "patient data" : r.file.labels.pay ? "pay or tax data" : "";
+  const holds = kind ? `your file "${r.file.name}" has ${kind} in it, and` : `your file "${r.file.name}" can be edited by anyone with the link, and`;
+  return `Hi ${o}, ${holds} ${who}. Do you know who that is and whether they still need it? If they do, tell us their work email and we will add them by name. If not, we will close it.`;
+}
+function mark(text, q) {
+  const i = q ? text.toLowerCase().indexOf(q.toLowerCase()) : -1;
+  return i < 0 ? esc(text) : esc(text.slice(0, i)) + "<mark>" + esc(text.slice(i, i + q.length)) + "</mark>" + esc(text.slice(i + q.length));
+}
+
+function draw() {
+  res = Engine.rehearse(co, st.rule, st.days);
+  const shown = () => res.filter(r => !st.show || r.outcome === st.show);
+  if (!shown().length) st.show = "";
+  if (!shown().some(r => r.file.id === st.file)) st.file = (shown().find(r => r.outcome === "swap") || shown()[0]).file.id;
+  $("#days").innerHTML = [30, 60, 90].map(d => `<button type="button" role="radio" aria-checked="${d === st.days}" data-d="${d}">${d} days</button>`).join("");
+  $("#tiles").innerHTML = ["ready", "swap", "ask"].map(k => `<button class="tile" data-k="${k}" aria-pressed="${st.show === k}"><b>${res.filter(r => r.outcome === k).length}</b><span><strong><i class="dot ${k}"></i>${NAMES[k]}</strong><span>${HINT[k]}</span></span></button>`).join("");
+  $("#list").innerHTML = shown().map(r => `<li><button class="row" data-f="${r.file.id}" aria-current="${r.file.id === st.file}"><i class="dot ${r.outcome}"></i><b>${esc(r.file.name)}</b><span class="s">${r.outcome === "ask" ? "Used by someone outside the company" : r.losers.length ? plural(r.losers.length, "coworker") + " would lose access" : "Nobody would lose access"}</span></button></li>`).join("");
+  view(); chart(); lookback(); drawLive();
+}
+function view() {
+  const r = res.find(x => x.file.id === st.file), f = r.file, key = g => g.to + g.id;
+  const plan = new Map((r.outcome === "ask" ? r.after : r.plan).map(g => [key(g), g])), had = new Map(f.grants.map(g => [key(g), g]));
+  const list = [...had.values()].map(g => {
+    const now = plan.get(key(g));
+    return !now ? `<li><span class="gone">${esc(grantName(g))}</span><em>${r.outcome === "ask" ? "would be removed" : "removed"}</em></li>`
+      : `<li><span>${esc(grantName(g))}</span><em>${now.role === g.role ? role(g.role) : role(g.role) + ", then " + role(now.role).replace("can ", "") + " only"}</em></li>`;
+  }).concat([...plan.values()].filter(g => !had.has(key(g))).map(g => `<li><span class="new">${esc(grantName(g))}</span><em>added, ${role(g.role)}</em></li>`));
+  const lab = f.labels, sens = lab.patient || lab.pay;
+  $("#view").innerHTML = `<h3>${esc(f.name)}</h3><p class="meta">Owned by ${esc(person(f.owner))}, ${esc(f.dept)}</p>
+    <div class="next ${r.outcome}"><b>${NAMES[r.outcome]}.</b> ${nextStep(r)}</div>
+    ${r.outcome === "ask" ? `<h4>Message to the owner</h4><p class="doc msg" id="q">${esc(question(r))}</p><p style="margin:8px 0 0"><button class="btn" id="copy">Copy message</button></p>` : ""}
+    <div class="two"><div><h4>Would lose access</h4><ul class="acc">${r.losers.length ? r.losers.map(l => `<li><span>${esc(person(l.who))}${co.people[l.who] ? `, ${esc(co.people[l.who].dept)}` : ""}</span><em>${plural(l.opens, l.edited && st.rule === "public-view-only" ? "edit" : "open")}, last ${ago(l.last)}</em></li>`).join("") : "<li>Nobody</li>"}</ul></div>
+    <div><h4>Who can open it</h4><ul class="acc">${list.join("")}</ul></div></div>
+    <h4>What is in the file</h4>
+    ${f.text === null ? `<img class="formpic" src="forms/${f.id}.png" alt="First page of the filled form">` : `<p class="doc">${mark(f.text, lab.quote)}</p>`}
+    <p class="why">${sens ? `Claude's reading: ${esc(lab.why)}${f.text === null ? ` It points to <mark>${esc(lab.quote)}</mark>.` : ""}` : "Claude found no patient or pay data here."}</p>`;
+}
+function chart() {
+  const c = Engine.compare(co, res), rows = [["Turned on for every file at once", c.cold], ["Rehearsed first", c.rehearsed]];
+  const narrow = $("#chart").clientWidth < 560, L = narrow ? 6 : 210, W = narrow ? 380 : 780, step = (W - L - 6) / 30, s = Math.min(step - 2, 15);
+  let y = 0, out = "";
+  rows.forEach(([name, o], i) => {
+    const top = Math.max(1, ...[...Array(30).keys()].map(d => o.filter(x => x[1] === d).length));
+    const h = Math.max(narrow ? 20 : 70, top * (s + 2));
+    if (narrow) { out += `<text class="nm" x="0" y="${y + 16}">${name}: ${o.length} refused</text>`; y += 24; }
+    else out += `<text class="big" x="0" y="${y + h - 38}">${o.length}</text><text class="nm" x="0" y="${y + h - 16}">${name}</text><text x="0" y="${y + h + 2}">opens refused in 30 days</text>`;
+    for (let d = 0; d < 30; d++) {
+      const day = o.filter(x => x[1] === d).sort((a, b) => (a[2] === "anonymous") - (b[2] === "anonymous"));
+      day.forEach((x, k) => { const a = x[2] === "anonymous"; out += `<rect x="${(L + d * step).toFixed(1)}" y="${(y + h - (k + 1) * (s + 2)).toFixed(1)}" width="${s.toFixed(1)}" height="${s.toFixed(1)}" rx="2" fill="${a ? "var(--paper)" : "var(--ink)"}" stroke="var(--ink)" stroke-width="${a ? 1.5 : 0}"/>`; });
+    }
+    out += `<line x1="${L}" x2="${W}" y1="${y + h + 1}" y2="${y + h + 1}" stroke="var(--rule)"/>`;
+    y += h + (i ? 0 : 34);
+  });
+  for (const d of [1, 10, 20, 30]) out += `<text x="${(L + (d - 1) * step + s / 2).toFixed(1)}" y="${y + 20}" text-anchor="${d === 1 ? "start" : d === 30 ? "end" : "middle"}">day ${d}</text>`;
+  const svg = $("#chart"); svg.setAttribute("viewBox", `0 0 ${W} ${y + 28}`); svg.innerHTML = out;
+  svg.setAttribute("aria-label", `Opens refused in the 30 days after the rule: ${c.cold.length} if turned on at once, ${c.rehearsed.length} if rehearsed.`);
+  const ppl = o => new Set(o.map(x => x[2]).filter(w => w !== "anonymous")).size;
+  const what = st.rule === "public-view-only" ? "opens and edits" : "opens";
+  $("#after-text").innerHTML = `The tool never sees these 30 days. Turned on for all ${res.length} files at once, this rule refuses <b>${c.cold.length}</b> ${what} from ${plural(ppl(c.cold), "known person", "known people")}${c.cold.some(x => x[2] === "anonymous") ? " and some it cannot name" : ""}. Rehearsed first, with approvals given the same day, it refuses <b>${c.rehearsed.length}</b>.${c.held ? ` The price: ${plural(c.held, "file")} ${c.held === 1 ? "stays" : "stay"} open until the owner answers.` : ""}`;
+}
+function lookback() {
+  const cells = [30, 60, 90].map(d => { const r = Engine.rehearse(co, st.rule, d); return [d, Engine.compare(co, r)]; });
+  $("#lbt").innerHTML = `<thead><tr><th>Look back</th><th class="num">Ready</th><th class="num">Give access first</th><th class="num">Ask the owner</th><th class="num">Refused in the next 30 days</th></tr></thead><tbody>${cells.map(([d, c]) => `<tr>${[`${d} days`, c.ready, c.swap, c.held, c.rehearsed.length].map((v, i) => `<td class="${i ? "num" : ""} ${d === st.days ? "on" : ""}">${v}</td>`).join("")}</tr>`).join("")}</tbody>`;
+}
+
+/* ---- the real Drive. It always uses the public link rule with a 90 day look back. */
+async function call(body) {
+  live.busy = true; live.error = ""; drawLive();
+  try {
+    const r = await fetch(live.url, body ? { method: "POST", headers: { "Content-Type": "text/plain" }, body: JSON.stringify(body) } : undefined);
+    const j = await r.json(); if (!j.ok) throw new Error(j.error); live.state = j;
+  } catch (e) { live.error = "Google Drive did not answer. Please try again in a minute."; }
+  live.busy = false; drawLive();
+}
+function drawLive() {
+  const by = new Map(Engine.rehearse(co, "public-patient", 90).map(r => [r.file.id, r])), rows = co.live.map(id => by.get(id)).filter(Boolean);
+  const S = live.state && new Map(live.state.files.map(f => [f.id, f])), ready = rows.filter(r => r.outcome === "ready").map(r => r.file.id);
+  const open = S ? ready.filter(id => S.get(id) && S.get(id).public) : [], shut = S ? live.state.files.filter(f => !f.public).length : 0;
+  const status = !live.url ? "The Drive account is not connected yet." : live.error || (live.busy ? "Talking to Google Drive..." : S ? `${shut} of ${live.state.files.length} files closed right now` : "");
+  $("#live").innerHTML = `<div class="lhead"><p aria-live="polite">${status}</p><span><button class="btn go" id="apply" ${live.busy || !open.length ? "disabled" : ""}>Close the ${ready.length} ready files</button> <button class="btn" id="undo" ${live.busy || !shut ? "disabled" : ""}>Undo</button></span></div>` +
+    rows.map(r => { const f = S && S.get(r.file.id); return `<div class="lrow"><div><b>${esc(r.file.name)}</b><small><i class="dot ${r.outcome}"></i>${NAMES[r.outcome]}</small></div>${f ? `<span class="st ${f.public ? "" : "shut"}">${f.public ? "PUBLIC LINK" : "PRIVATE"}</span><a href="${esc(f.url)}" target="_blank" rel="noopener">Open in Drive</a>` : `<span></span><span></span>`}</div>`; }).join("") +
+    `<p class="lfoot">The status is read back from Google Drive after each change. Everyone who visits shares the same ten files, and changes left in place are undone after 15 minutes, the next time someone loads this page.</p>`;
+}
+
+document.addEventListener("click", e => {
+  const t = e.target.closest("button"); if (!t) return;
+  if (t.dataset.d) { st.days = +t.dataset.d; draw(); $(`#days [data-d="${st.days}"]`).focus(); }
+  else if (t.dataset.k) { st.show = st.show === t.dataset.k ? "" : t.dataset.k; st.file = ""; draw(); $(`.tile[data-k="${t.dataset.k}"]`).focus(); }
+  else if (t.dataset.f) { st.file = t.dataset.f; document.querySelectorAll(".row").forEach(b => b.setAttribute("aria-current", b.dataset.f === st.file)); view(); $("#view").scrollTop = 0; }
+  else if (t.id === "copy") navigator.clipboard.writeText($("#q").textContent).then(() => { t.textContent = "Copied"; });
+  else if (t.id === "undo") call({ action: "undo" });
+  else if (t.id === "apply") call({ action: "apply", ids: Engine.rehearse(co, "public-patient", 90).filter(r => r.outcome === "ready" && co.live.includes(r.file.id)).map(r => r.file.id) });
+});
+$("#days").addEventListener("keydown", e => {
+  const i = { ArrowRight: 30, ArrowDown: 30, ArrowLeft: -30, ArrowUp: -30 }[e.key]; if (!i) return;
+  e.preventDefault(); st.days = Math.min(90, Math.max(30, st.days + i)); draw(); $(`#days [data-d="${st.days}"]`).focus();
+});
+$("#rule").addEventListener("change", e => { st = { ...st, rule: e.target.value, show: "", file: "" }; draw(); });
+let wide = innerWidth; addEventListener("resize", () => { if (co && innerWidth !== wide) { wide = innerWidth; chart(); } });
+
+Promise.all(["data.json", "live.json"].map(p => fetch(p).then(r => r.json()))).then(([d, l]) => {
+  co = d; live.url = l.url;
+  $("#rule").innerHTML = Engine.RULES.map(r => `<option value="${r.id}">${r.name}</option>`).join("");
+  const q = d.reading, all = q.runs.every(n => n === q.files);
+  $("#reading-text").innerHTML = `Claude read all ${q.files} files and answered two questions: is there patient data, and is there pay or tax data? A yes counts only if the words it quotes are really in the file. ${all ? `In three separate runs it matched the answer key on all ${q.files} files each time` : `In three separate runs it matched the answer key on ${q.runs.join(", ")} of ${q.files} files`}, including ${q.tricky} made to mislead, such as a filled-in "blank" template and meeting notes that name one patient. The files are made up and short, so expect real ones to be harder.`;
+  draw(); if (live.url) call();
+});
+</script><!-- demo-chrome --><footer class="demo-foot"><span>A working build by <a href="https://pranavgudise.dev/">Pranav Gudise</a>. Synthetic or public data only.</span><a href="https://github.com/pg2342-hub/access-cleanup-rehearsal">github.com/pg2342-hub/access-cleanup-rehearsal</a></footer><!-- /demo-chrome -->
+</body></html>
